@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paramètres - Semaine de l'Industrie 2026</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#05549D",
+                        "primary-dark": "#063A6B",
+                        "primary-darker": "#082A4D",
+                        accent: "#F0A504",
+                        success: "#6BB848",
+                        surface: "#F9F9F9",
+                        "surface-dark": "#0F172A",
+                        border: "#EDEDED",
+                        text: {
+                            main: "#333333",
+                            light: "#666666",
+                            inverse: "#FFFFFF"
+                        }
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        headline: ["Manrope", "sans-serif"],
+                        display: ["Manrope", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                        label: ["Space Grotesk", "monospace"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .bg-blueprint {
+            background-color: #F9F9F9;
+            background-image: linear-gradient(rgba(5, 84, 157, 0.03) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(5, 84, 157, 0.03) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-blueprint text-text-main font-body flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="bg-[#0F172A] flex flex-col h-screen p-4 fixed left-0 top-0 w-64 border-r border-white/10 shadow-xl z-50">
+<div class="mb-8 px-2">
+<h1 class="font-label font-bold text-white tracking-[0.14em] uppercase">SI // 2026</h1>
+<p class="font-label uppercase tracking-widest text-xs text-white/50 mt-1">ADMINISTRATION</p>
+</div>
+<button class="bg-[#F0A504] text-[#2B1D00] font-bold rounded-lg py-3 px-4 mb-8 flex items-center justify-center gap-2 hover:bg-white/10 transition-all scale-95 active:scale-90 w-full text-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add</span>
+            Nouvelle Inscription
+        </button>
+<nav class="flex-1 overflow-y-auto space-y-1">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-white/70 hover:text-white hover:bg-white/5 transition-colors text-sm font-medium" href="admin-tableau-de-bord.html">
+<span class="material-symbols-outlined">dashboard</span>
+                Tableau de bord
+            </a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-white/70 hover:text-white hover:bg-white/5 transition-colors text-sm font-medium" href="admin-inscriptions.html">
+<span class="material-symbols-outlined">how_to_reg</span>
+                Inscriptions
+            </a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-white/70 hover:text-white hover:bg-white/5 transition-colors text-sm font-medium" href="admin-contenu.html">
+<span class="material-symbols-outlined">calendar_today</span>
+                Programme
+            </a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-white/70 hover:text-white hover:bg-white/5 transition-colors text-sm font-medium" href="admin-contenu.html">
+<span class="material-symbols-outlined">record_voice_over</span>
+                Intervenants
+            </a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-white/70 hover:text-white hover:bg-white/5 transition-colors text-sm font-medium" href="admin-contenu.html">
+<span class="material-symbols-outlined">handshake</span>
+                Partenaires
+            </a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-white/70 hover:text-white hover:bg-white/5 transition-colors text-sm font-medium" href="admin-contenu.html">
+<span class="material-symbols-outlined">newspaper</span>
+                Actualités
+            </a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-white/70 hover:text-white hover:bg-white/5 transition-colors text-sm font-medium" href="admin-contenu.html">
+<span class="material-symbols-outlined">inventory_2</span>
+                Archives
+            </a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-white/70 hover:text-white hover:bg-white/5 transition-colors text-sm font-medium" href="admin-candidatures.html">
+<span class="material-symbols-outlined">military_tech</span>
+                Concours
+            </a>
+</nav>
+<div class="mt-auto pt-4 border-t border-white/10 space-y-1">
+<div class="px-3 py-2 flex items-center gap-3 mb-2">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white font-bold text-sm">AK</div>
+<div class="flex-1 overflow-hidden">
+<p class="text-sm font-medium text-white truncate">Awa K.</p>
+<p class="text-xs text-white/50 truncate">Administrateur</p>
+</div>
+</div>
+<a class="flex items-center gap-3 px-3 py-2.5 bg-[#F0A504] text-[#2B1D00] font-bold rounded-lg text-sm" href="admin-parametres.html">
+<span class="material-symbols-outlined">settings</span>
+                Paramètres
+            </a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-white/70 hover:text-white hover:bg-white/5 transition-colors text-sm font-medium" href="connexion-admin.html">
+<span class="material-symbols-outlined">logout</span>
+                Déconnexion
+            </a>
+</div>
+</aside>
+<!-- Main Content Wrapper -->
+<div class="flex-1 ml-64 flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="bg-white/80 backdrop-blur-md flex justify-between items-center h-16 px-8 sticky top-0 z-40 w-full border-b border-[#EDEDED] shadow-sm">
+<div class="flex items-center gap-4">
+<div class="text-sm font-body text-[#666666]">
+                    Tableau de bord <span class="mx-2">/</span> <span class="font-semibold text-primary">Paramètres</span>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<a class="text-sm font-medium text-[#333333] hover:text-[#F0A504] transition-colors" href="accueil.html">Voir le site public</a>
+<div class="flex items-center gap-4 border-l border-border pl-6">
+<div class="font-label font-bold text-primary tracking-widest text-sm bg-primary/5 px-3 py-1 rounded">J-24</div>
+<button class="text-text-light hover:text-primary transition-colors opacity-80 hover:opacity-100 relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-accent rounded-full border border-white"></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 p-8 lg:px-12 max-w-7xl mx-auto w-full">
+<div class="flex flex-col md:flex-row gap-8">
+<!-- Settings Sub-Navigation -->
+<nav class="w-full md:w-64 flex-shrink-0">
+<div class="sticky top-24 space-y-1">
+<p class="font-label text-xs uppercase tracking-[0.14em] text-primary mb-4 px-3">// CONFIGURATION</p>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-text-main hover:bg-white/50 transition-colors text-sm font-medium" href="#">
+<span class="material-symbols-outlined text-text-light">settings_applications</span>
+                            Général
+                        </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-white shadow-sm border-l-4 border-primary text-primary font-semibold text-sm" href="#">
+<span class="material-symbols-outlined text-primary">event</span>
+                            Événement
+                        </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-text-main hover:bg-white/50 transition-colors text-sm font-medium" href="admin-inscriptions.html">
+<span class="material-symbols-outlined text-text-light">app_registration</span>
+                            Inscriptions
+                        </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-text-main hover:bg-white/50 transition-colors text-sm font-medium" href="#">
+<span class="material-symbols-outlined text-text-light">group</span>
+                            Utilisateurs &amp; rôles
+                        </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-text-main hover:bg-white/50 transition-colors text-sm font-medium" href="#">
+<span class="material-symbols-outlined text-text-light">notifications_active</span>
+                            Notifications
+                        </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-text-main hover:bg-white/50 transition-colors text-sm font-medium" href="#">
+<span class="material-symbols-outlined text-text-light">cable</span>
+                            Intégrations
+                        </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-text-main hover:bg-white/50 transition-colors text-sm font-medium" href="#">
+<span class="material-symbols-outlined text-text-light">security</span>
+                            Sécurité
+                        </a>
+</div>
+</nav>
+<!-- Form Panel -->
+<div class="flex-1">
+<div class="bg-white rounded-[12px] shadow-sm border border-border overflow-hidden">
+<div class="p-6 border-b border-border flex justify-between items-center bg-surface/50">
+<h2 class="font-headline font-extrabold text-2xl text-primary tracking-tight">Paramètres de l'événement</h2>
+<span class="font-label text-xs uppercase tracking-widest text-text-light bg-surface px-3 py-1 rounded border border-border">SI // 2026</span>
+</div>
+<div class="p-8 space-y-8">
+<!-- Basic Info -->
+<div class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="md:col-span-2">
+<label class="block text-sm font-semibold text-text-main mb-2">Nom de l'événement</label>
+<input class="w-full rounded-lg border-border focus:border-primary focus:ring-primary text-sm p-3" type="text" value="La Semaine de l'Industrie — 3e édition"/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-text-main mb-2">Édition en cours</label>
+<input class="w-full rounded-lg border-border focus:border-primary focus:ring-primary text-sm p-3 font-label text-center" type="text" value="2026"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-semibold text-text-main mb-2">Dates</label>
+<div class="flex items-center gap-2">
+<input class="w-full rounded-lg border-border focus:border-primary focus:ring-primary text-sm p-3 font-label" type="date" value="2026-02-25"/>
+<span class="text-text-light text-sm">au</span>
+<input class="w-full rounded-lg border-border focus:border-primary focus:ring-primary text-sm p-3 font-label" type="date" value="2026-02-28"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-text-main mb-2">Lieu</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-text-light">location_on</span>
+<input class="w-full rounded-lg border-border focus:border-primary focus:ring-primary text-sm p-3 pl-10" type="text" value="INP-HB, Yamoussoukro — Côte d'Ivoire"/>
+</div>
+</div>
+</div>
+<div>
+<label class="block text-sm font-semibold text-text-main mb-2">Thème</label>
+<input class="w-full rounded-lg border-border focus:border-primary focus:ring-primary text-sm p-3" type="text" value="L'industrie au service du développement durable"/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-text-main mb-2">Description courte</label>
+<textarea class="w-full rounded-lg border-border focus:border-primary focus:ring-primary text-sm p-3" rows="4">Événement majeur réunissant les acteurs de l'industrie, les étudiants et les décideurs pour échanger sur les enjeux de l'industrialisation durable en Afrique de l'Ouest.</textarea>
+</div>
+</div>
+<hr class="border-border"/>
+<!-- Logo & Visuals -->
+<div>
+<h3 class="font-label text-xs uppercase tracking-[0.14em] text-primary mb-4">// IDENTITÉ VISUELLE</h3>
+<label class="block text-sm font-semibold text-text-main mb-2">Logo principal</label>
+<div class="mt-2 flex justify-center rounded-lg border border-dashed border-gray-900/25 px-6 py-10 bg-surface/50 hover:bg-surface transition-colors cursor-pointer group">
+<div class="text-center">
+<span class="material-symbols-outlined text-4xl text-gray-300 group-hover:text-primary transition-colors mb-2">cloud_upload</span>
+<div class="mt-4 flex text-sm leading-6 text-gray-600 justify-center">
+<span class="relative cursor-pointer rounded-md bg-white font-semibold text-primary focus-within:outline-none focus-within:ring-2 focus-within:ring-primary focus-within:ring-offset-2 hover:text-primary-dark px-2">
+<span>Téléverser un fichier</span>
+<input class="sr-only" id="file-upload" name="file-upload" type="file"/>
+</span>
+<p class="pl-1">ou glisser-déposer</p>
+</div>
+<p class="text-xs leading-5 text-gray-500 mt-1">PNG, JPG, SVG jusqu'à 5MB</p>
+</div>
+</div>
+</div>
+<hr class="border-border"/>
+<!-- Settings & Toggles -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div>
+<h3 class="font-label text-xs uppercase tracking-[0.14em] text-primary mb-4">// FONCTIONNALITÉS</h3>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div>
+<p class="text-sm font-semibold text-text-main">Compte à rebours public</p>
+<p class="text-xs text-text-light">Afficher sur la page d'accueil</p>
+</div>
+<button aria-checked="true" class="bg-success relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2" role="switch" type="button">
+<span class="translate-x-5 pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<p class="text-sm font-semibold text-text-main">Ouverture des inscriptions</p>
+<p class="text-xs text-text-light">Permettre aux visiteurs de s'inscrire</p>
+</div>
+<button aria-checked="true" class="bg-success relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2" role="switch" type="button">
+<span class="translate-x-5 pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<p class="text-sm font-semibold text-text-main">Mode maintenance</p>
+<p class="text-xs text-text-light">Rendre le site inaccessible au public</p>
+</div>
+<button aria-checked="false" class="bg-gray-200 relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2" role="switch" type="button">
+<span class="translate-x-0 pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+</div>
+</div>
+<div>
+<h3 class="font-label text-xs uppercase tracking-[0.14em] text-primary mb-4">// LOCALISATION</h3>
+<div class="space-y-4">
+<div>
+<label class="block text-sm font-semibold text-text-main mb-2">Fuseau horaire</label>
+<select class="w-full rounded-lg border-border focus:border-primary focus:ring-primary text-sm p-3">
+<option selected="">(UTC+00:00) Abidjan</option>
+<option>(UTC+01:00) Paris</option>
+<option>(UTC-05:00) New York</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-semibold text-text-main mb-2">Langue par défaut</label>
+<select class="w-full rounded-lg border-border focus:border-primary focus:ring-primary text-sm p-3">
+<option selected="">Français</option>
+<option>Anglais</option>
+</select>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="p-6 bg-surface border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
+<div class="text-xs text-text-light flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">info</span>
+                                Dernière modification le 16/07/2026 par Awa K.
+                            </div>
+<div class="flex items-center gap-4 w-full md:w-auto">
+<button class="px-6 py-2.5 text-sm font-semibold text-text-main hover:text-primary transition-colors">
+                                    Annuler
+                                </button>
+<button class="px-6 py-2.5 bg-accent text-[#2B1D00] text-sm font-bold rounded-[8px] hover:-translate-y-0.5 hover:shadow-md transition-all w-full md:w-auto">
+                                    Enregistrer les modifications
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<span class="inline-block bg-primary-dark/10 text-primary-dark font-label text-xs font-bold px-3 py-1 rounded uppercase tracking-widest border border-primary-dark/20">
+                    DONNÉES D'ILLUSTRATION — MODE DÉMO
+                </span>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-[#EDEDED] bg-[#F9F9F9] flex justify-between items-center p-6">
+<p class="font-body text-xs text-[#333333]">© 2026 ESI · INP-HB · Ministère du Commerce et de l'Industrie.</p>
+<div class="flex gap-4">
+<a class="font-body text-xs text-[#333333] hover:text-[#05549D] no-underline" href="#">Support Technique</a>
+<a class="font-body text-xs text-[#333333] hover:text-[#05549D] no-underline" href="#">Mentions Légales</a>
+<a class="font-body text-xs text-[#333333] hover:text-[#05549D] no-underline" href="#">Confidentialité</a>
+</div>
+</footer>
+</div>
+
+<!-- === PROTOTYPE NAV (injecté) === -->
+<style>
+#pv-fab{position:fixed;right:18px;bottom:18px;z-index:99999;background:#0F172A;color:#fff;
+border:1px solid #05549D;border-radius:9999px;padding:10px 16px;font:600 13px/1 'Inter',system-ui,sans-serif;
+cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35);display:flex;align-items:center;gap:8px}
+#pv-fab .pv-dot{width:7px;height:7px;border-radius:9999px;background:#F0A504;display:inline-block}
+#pv-panel{position:fixed;right:18px;bottom:64px;z-index:99999;width:288px;max-height:72vh;overflow:auto;
+background:#0F172A;color:#e5e7eb;border:1px solid #1e293b;border-radius:12px;padding:14px 14px 18px;
+box-shadow:0 16px 40px rgba(0,0,0,.5);display:none;font-family:'Inter',system-ui,sans-serif}
+#pv-panel.pv-open{display:block}
+#pv-panel .pv-hd{font:700 12px/1.3 'Space Grotesk','Inter',monospace;letter-spacing:.12em;text-transform:uppercase;color:#F0A504;margin:0 0 4px}
+#pv-panel .pv-sub{font-size:11px;color:#94a3b8;margin:0 0 12px}
+#pv-panel .pv-grp{font:700 10px/1 monospace;letter-spacing:.14em;text-transform:uppercase;color:#64748b;margin:14px 0 6px;border-top:1px solid #1e293b;padding-top:12px}
+#pv-panel .pv-grp:first-of-type{border-top:0;padding-top:0}
+#pv-panel .pv-lnk{display:block;padding:7px 10px;border-radius:8px;color:#e5e7eb;text-decoration:none;font-size:13px;transition:background .12s}
+#pv-panel .pv-lnk:hover{background:#1e293b;color:#fff}
+#pv-panel .pv-cur{background:#05549D;color:#fff;font-weight:600}
+@media print{#pv-fab,#pv-panel{display:none!important}}
+</style>
+<button id="pv-fab" onclick="var p=document.getElementById('pv-panel');p.classList.toggle('pv-open')">
+<span class="pv-dot"></span>Toutes les pages</button>
+<div id="pv-panel">
+<p class="pv-hd">Prototype — SI 2026</p>
+<p class="pv-sub">Naviguez entre les 26 écrans. Les liens de la navbar, du footer et les CTA sont câblés.</p>
+<div class="pv-grp">Pages publiques</div>
+<a class="pv-lnk" href="accueil.html">Accueil</a>
+<a class="pv-lnk" href="programme.html">Programme</a>
+<a class="pv-lnk" href="intervenants.html">Intervenants</a>
+<a class="pv-lnk" href="projets-concours.html">Projets &amp; Concours</a>
+<a class="pv-lnk" href="sponsoring.html">Sponsoring &amp; Partenariat</a>
+<a class="pv-lnk" href="archives.html">Archives</a>
+<a class="pv-lnk" href="inscription.html">Inscription</a>
+<a class="pv-lnk" href="contact.html">Contact</a>
+<div class="pv-grp">Pages de détail</div>
+<a class="pv-lnk" href="detail-edition-2025.html">Détail édition 2025</a>
+<a class="pv-lnk" href="fiche-intervenant.html">Fiche intervenant</a>
+<a class="pv-lnk" href="article.html">Article d&#x27;actualité</a>
+<a class="pv-lnk" href="fiche-partenaire.html">Fiche partenaire</a>
+<div class="pv-grp">Espace compte</div>
+<a class="pv-lnk" href="confirmation-inscription.html">Confirmation d&#x27;inscription</a>
+<a class="pv-lnk" href="connexion.html">Connexion</a>
+<a class="pv-lnk" href="mot-de-passe-oublie.html">Mot de passe oublié</a>
+<a class="pv-lnk" href="reinitialisation.html">Réinitialisation</a>
+<a class="pv-lnk" href="creation-compte.html">Création de compte</a>
+<a class="pv-lnk" href="mon-espace.html">Mon espace</a>
+<div class="pv-grp">Back-office (admin)</div>
+<a class="pv-lnk" href="connexion-admin.html">Connexion admin</a>
+<a class="pv-lnk" href="admin-tableau-de-bord.html">Tableau de bord</a>
+<a class="pv-lnk" href="admin-inscriptions.html">Gestion des inscriptions</a>
+<a class="pv-lnk" href="admin-contenu.html">Gestion de contenu</a>
+<a class="pv-lnk" href="admin-candidatures.html">Candidatures &amp; jury</a>
+<a class="pv-lnk pv-cur" href="admin-parametres.html">Paramètres</a>
+<div class="pv-grp">Système</div>
+<a class="pv-lnk" href="mentions-legales.html">Mentions légales</a>
+<a class="pv-lnk" href="p404.html">Page 404</a>
+</div>
+<script>
+(function(){
+ function nrm(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
+ var FLOW={
+  "se connecter":"mon-espace.html","connexion a mon espace":"mon-espace.html",
+  "creer mon compte":"mon-espace.html","valider mon inscription":"confirmation-inscription.html",
+  "finaliser mon inscription":"confirmation-inscription.html",
+  "acceder au back office":"admin-tableau-de-bord.html","se connecter au back office":"admin-tableau-de-bord.html",
+  "envoyer le lien":"connexion.html","envoyer les instructions":"connexion.html",
+  "envoyer le lien de recuperation":"connexion.html",
+  "reinitialiser mon mot de passe":"connexion.html","reinitialiser le mot de passe":"connexion.html",
+  "definir le nouveau mot de passe":"connexion.html"
+ };
+ document.addEventListener('click',function(e){
+  var el=e.target.closest('button, a[href="#"], a:not([href])');
+  if(!el||el.id==='pv-fab'||el.closest('#pv-panel'))return;
+  var c=el.cloneNode(true);
+  c.querySelectorAll('.material-symbols-outlined,.material-icons,svg,i').forEach(function(n){n.remove();});
+  var t=nrm(c.textContent);
+  if(!t)return;
+  for(var k in FLOW){ if(t===k||t.indexOf(k)!==-1){ e.preventDefault(); location.href=FLOW[k]; return; } }
+ },true);
+})();
+</script>
+<!-- === /PROTOTYPE NAV === -->
+
+</body></html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact - La Semaine de l'Industrie 2026</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@800&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#05549D',
+                            light: '#0a6ec9',
+                            dark: '#033b6f',
+                        },
+                        accent: {
+                            DEFAULT: '#F0A504',
+                            hover: '#d99403',
+                        },
+                        night: {
+                            DEFAULT: '#063A6B',
+                            darker: '#082A4D',
+                            deep: '#0F172A',
+                        },
+                        success: '#6BB848',
+                        surface: {
+                            light: '#F9F9F9',
+                            DEFAULT: '#FFFFFF',
+                        }
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "display": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Space Grotesk", "monospace"]
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .blueprint-pattern {
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="font-body text-[#333333] bg-surface-light antialiased selection:bg-accent selection:text-[#2B1D00]">
+<!-- TopNavBar -->
+<nav class="bg-white/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-gray-200 shadow-sm transition-all duration-200">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<a class="font-headline font-extrabold text-lg text-[#05549D] leading-tight hover:opacity-90 transition-all duration-200 active:scale-95" href="accueil.html">
+                La Semaine de l'Industrie
+            </a>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="font-body font-medium text-sm text-[#05549D] hover:text-[#F0A504] transition-colors" href="accueil.html">Accueil</a>
+<a class="font-body font-medium text-sm text-[#05549D] hover:text-[#F0A504] transition-colors" href="programme.html">Programme</a>
+<a class="font-body font-medium text-sm text-[#05549D] hover:text-[#F0A504] transition-colors" href="intervenants.html">Intervenants</a>
+<a class="font-body font-medium text-sm text-[#05549D] hover:text-[#F0A504] transition-colors" href="projets-concours.html">Projets &amp; Concours</a>
+<a class="font-body font-medium text-sm text-[#05549D] hover:text-[#F0A504] transition-colors" href="sponsoring.html">Sponsoring &amp; Partenariat</a>
+<a class="font-body font-medium text-sm text-[#05549D] hover:text-[#F0A504] transition-colors" href="archives.html">Archives</a>
+</div>
+<a class="hidden md:inline-flex items-center justify-center bg-[#F0A504] text-[#2B1D00] font-body font-bold text-sm px-6 py-2.5 rounded-lg hover:opacity-90 hover:shadow-md transition-all duration-200 active:scale-95" href="inscription.html">
+                S'inscrire
+            </a>
+<button class="md:hidden text-[#05549D] p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-[72px]">
+<!-- HERO COMPACT -->
+<section class="relative bg-night-deep overflow-hidden pt-20 pb-24">
+<div class="absolute inset-0 blueprint-pattern opacity-30"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-8">
+<nav class="flex text-sm text-gray-400 mb-8 font-body">
+<ol class="inline-flex items-center space-x-2">
+<li class="inline-flex items-center">
+<a class="hover:text-white transition-colors" href="accueil.html">Accueil</a>
+</li>
+<li>
+<span class="mx-2 text-gray-500">/</span>
+</li>
+<li class="text-white">Contact</li>
+</ol>
+</nav>
+<p class="font-label uppercase tracking-widest text-xs text-accent mb-4">
+                    // SI // CONTACT
+                </p>
+<h1 class="font-headline font-extrabold text-5xl md:text-6xl text-white tracking-tight leading-tight mb-6">
+                    Contactez-nous
+                </h1>
+<p class="font-body text-lg text-gray-300 max-w-2xl leading-relaxed">
+                    Une question sur l'événement, le programme, un partenariat ou le concours ? Notre équipe technique et institutionnelle vous répond dans les plus brefs délais.
+                </p>
+</div>
+</section>
+<!-- SECTION PRINCIPALE (Formulaire & Infos) -->
+<section class="py-24 bg-surface-light relative">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+<!-- COLONNE GAUCHE : Formulaire -->
+<div class="lg:col-span-7">
+<div class="bg-surface rounded-xl shadow-sm border border-gray-100 p-8 md:p-10">
+<h2 class="font-headline font-extrabold text-3xl text-primary mb-8 tracking-tight">Écrivez-nous</h2>
+<form action="#" class="space-y-6" method="POST">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1 font-body" for="nom">Nom complet</label>
+<input class="w-full rounded-lg border-gray-300 shadow-sm focus:border-accent focus:ring-accent transition-colors font-body" id="nom" name="nom" required="" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1 font-body" for="email">Adresse e-mail</label>
+<input class="w-full rounded-lg border-gray-300 shadow-sm focus:border-accent focus:ring-accent transition-colors font-body" id="email" name="email" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1 font-body" for="telephone">Téléphone (facultatif)</label>
+<input class="w-full rounded-lg border-gray-300 shadow-sm focus:border-accent focus:ring-accent transition-colors font-body" id="telephone" name="telephone" type="tel"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1 font-body" for="sujet">Sujet</label>
+<select class="w-full rounded-lg border-gray-300 shadow-sm focus:border-accent focus:ring-accent transition-colors font-body" id="sujet" name="sujet">
+<option>Informations générales</option>
+<option>Inscription &amp; participation</option>
+<option>Partenariat &amp; sponsoring</option>
+<option>Concours de projets</option>
+<option>Presse &amp; médias</option>
+<option>Autre</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1 font-body" for="message">Votre message</label>
+<textarea class="w-full rounded-lg border-gray-300 shadow-sm focus:border-accent focus:ring-accent transition-colors font-body resize-none" id="message" name="message" required="" rows="5"></textarea>
+</div>
+<div class="flex items-start">
+<div class="flex items-center h-5">
+<input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary" id="rgpd" name="rgpd" required="" type="checkbox"/>
+</div>
+<div class="ml-3 text-sm">
+<label class="font-body text-gray-600" for="rgpd">J'accepte que mes informations soient utilisées pour traiter ma demande dans le cadre exclusif de l'événement.</label>
+</div>
+</div>
+<div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+<button class="w-full sm:w-auto inline-flex justify-center items-center px-8 py-3.5 border border-transparent text-base font-bold rounded-lg text-[#2B1D00] bg-accent hover:bg-accent-hover hover:-translate-y-0.5 transition-all duration-200 shadow-sm" type="submit">
+                                        Envoyer le message
+                                        <span class="material-symbols-outlined ml-2 text-xl" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+<p class="text-xs text-gray-500 font-label uppercase tracking-wider">
+                                        // RÉPONSE SOUS 48H OUVRÉES
+                                    </p>
+</div>
+</form>
+</div>
+</div>
+<!-- COLONNE DROITE : Coordonnées -->
+<div class="lg:col-span-5 space-y-6">
+<!-- Bloc Coordonnées Principales -->
+<div class="bg-surface p-6 md:p-8 rounded-xl shadow-sm border border-gray-100 flex flex-col space-y-6">
+<h3 class="font-headline font-bold text-xl text-night-deep border-b border-gray-100 pb-4">Coordonnées</h3>
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mt-1 mr-4">location_on</span>
+<div>
+<p class="font-label text-xs uppercase tracking-widest text-primary mb-1">Campus Principal</p>
+<p class="font-body text-gray-700 leading-relaxed">
+                                        ESI — École Supérieure d'Industrie<br/>
+                                        INP-HB, BP 1093<br/>
+                                        Yamoussoukro, Côte d'Ivoire
+                                    </p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mt-1 mr-4">mail</span>
+<div>
+<p class="font-label text-xs uppercase tracking-widest text-primary mb-1">E-mail institutionnel</p>
+<a class="font-body text-gray-700 hover:text-accent transition-colors" href="mailto:contact@semaineindustrie.esi.inphb.ci">
+                                        contact@semaineindustrie.esi.inphb.ci
+                                    </a>
+</div>
+</div>
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mt-1 mr-4">call</span>
+<div>
+<p class="font-label text-xs uppercase tracking-widest text-primary mb-1">Téléphone direct</p>
+<p class="font-body text-gray-700">+225 00 00 00 00 00 <span class="text-xs text-gray-400 italic">(Provisoire)</span></p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mt-1 mr-4">schedule</span>
+<div>
+<p class="font-label text-xs uppercase tracking-widest text-primary mb-1">Horaires d'ouverture</p>
+<p class="font-body text-gray-700">Du lundi au vendredi<br/>08 h 00 – 17 h 00 (GMT)</p>
+</div>
+</div>
+</div>
+<!-- Contacts Dédiés -->
+<div class="bg-blue-50/50 p-6 rounded-xl border border-blue-100">
+<h3 class="font-headline font-bold text-lg text-primary mb-4 flex items-center">
+<span class="material-symbols-outlined mr-2 text-accent">badge</span>
+                                Contacts spécifiques
+                            </h3>
+<ul class="space-y-3 font-body text-sm text-gray-700">
+<li class="flex justify-between items-center border-b border-blue-100/50 pb-2">
+<span class="font-medium">Partenariats</span>
+<a class="text-primary hover:text-accent transition-colors" href="sponsoring.html">partenaires@...</a>
+</li>
+<li class="flex justify-between items-center border-b border-blue-100/50 pb-2">
+<span class="font-medium">Presse</span>
+<a class="text-primary hover:text-accent transition-colors" href="#">presse@...</a>
+</li>
+<li class="flex justify-between items-center">
+<span class="font-medium">Concours</span>
+<a class="text-primary hover:text-accent transition-colors" href="projets-concours.html">concours@...</a>
+</li>
+</ul>
+</div>
+<!-- Réseaux Sociaux -->
+<div class="bg-surface p-6 rounded-xl shadow-sm border border-gray-100">
+<h3 class="font-headline font-bold text-lg text-night-deep mb-4">Suivez-nous</h3>
+<div class="flex space-x-3">
+<a class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-500 hover:bg-accent hover:text-[#2B1D00] hover:-translate-y-1 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-500 hover:bg-accent hover:text-[#2B1D00] hover:-translate-y-1 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-xl">work</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-500 hover:bg-accent hover:text-[#2B1D00] hover:-translate-y-1 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-xl">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-50 flex items-center justify-center text-gray-500 hover:bg-accent hover:text-[#2B1D00] hover:-translate-y-1 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-xl">play_circle</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- BANDE PLAN D'ACCÈS -->
+<section class="border-y border-gray-200 bg-white">
+<div class="grid grid-cols-1 lg:grid-cols-2">
+<!-- Visuel Plan (Blueprint) -->
+<div class="relative min-h-[300px] lg:min-h-[400px]" data-alt="A highly detailed, stylized aerial view map of a university campus (INP-HB). The map is designed with a premium technical blueprint aesthetic, utilizing a duotone color palette of deep navy blue and stark white structural lines. It looks like a precision engineering schematic. A single, glowing, vibrant orange location pin prominently marks a central building. High-end corporate, institutional, and industrial mood." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDY7_XoJSbxNDpl3wmDTRXyQJcS2_TMsfMgvxCzF41Ri9ylDM28iPZMZJwC13JSMrts5ctgZHYtQpN3JBx1H2lJMyM1Yut_BfQVOdsnQux8ru3TZVFFGHZPoXHYZwUW_Z0TXYpBOlb96W7MONHgyflo1DiyiDBC9HHUv9XLmjb47ICDzzOv68DMH8P1-g9CuCylNUMt7xgOcCJ192uk9IpBrxMCvbiINeQBD-1gcU_qOWQPch2CpVSv9y86aLFSI2Ste8YlHZrbTwH6'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+</div>
+<!-- Texte Plan -->
+<div class="flex flex-col justify-center p-12 lg:p-20 bg-night-deep text-white">
+<p class="font-label uppercase tracking-widest text-xs text-accent mb-4">
+                        // LOCALISATION
+                    </p>
+<h2 class="font-headline font-extrabold text-3xl md:text-4xl tracking-tight mb-6">
+                        Nous trouver
+                    </h2>
+<p class="font-body text-gray-300 leading-relaxed mb-8 max-w-lg">
+                        L'événement se tient au cœur du campus historique de l'INP-HB à Yamoussoukro, capitale politique. Un fléchage dédié et des navettes depuis les hôtels partenaires seront prévus pendant toute la semaine de l'événement.
+                    </p>
+<div>
+<a class="inline-flex items-center px-6 py-3 border-2 border-primary text-white font-bold rounded-lg hover:bg-primary hover:border-transparent transition-all duration-200" href="#">
+                            Voir l'itinéraire détaillé
+                            <span class="material-symbols-outlined ml-2 text-lg">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="py-24 bg-surface-light">
+<div class="max-w-4xl mx-auto px-8">
+<div class="text-center mb-16">
+<p class="font-label uppercase tracking-widest text-xs text-primary mb-3">
+                        // ASSISTANCE
+                    </p>
+<h2 class="font-headline font-extrabold text-3xl md:text-4xl text-night-deep tracking-tight">
+                        Questions fréquentes
+                    </h2>
+</div>
+<div class="space-y-4">
+<details class="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5 p-6 text-night-deep font-bold font-body">
+                            Comment m'inscrire à l'événement ?
+                            <span class="shrink-0 transition duration-300 group-open:-rotate-180 text-primary">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<div class="px-6 pb-6 text-gray-600 font-body leading-relaxed border-t border-gray-50 pt-4">
+                            L'inscription se fait exclusivement en ligne via notre portail dédié. Vous devrez créer un compte, sélectionner votre profil (étudiant, professionnel, partenaire) et choisir les sessions auxquelles vous souhaitez assister.
+                        </div>
+</details>
+<details class="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5 p-6 text-night-deep font-bold font-body">
+                            Comment devenir partenaire ou sponsor ?
+                            <span class="shrink-0 transition duration-300 group-open:-rotate-180 text-primary">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<div class="px-6 pb-6 text-gray-600 font-body leading-relaxed border-t border-gray-50 pt-4">
+                            Veuillez remplir le formulaire de contact ci-dessus en sélectionnant "Partenariat &amp; sponsoring" ou contacter directement notre cellule dédiée à l'adresse indiquée. Un dossier de sponsoring avec les différentes offres vous sera transmis.
+                        </div>
+</details>
+<details class="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5 p-6 text-night-deep font-bold font-body">
+                            Comment participer au concours de projets d'ingénierie ?
+                            <span class="shrink-0 transition duration-300 group-open:-rotate-180 text-primary">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<div class="px-6 pb-6 text-gray-600 font-body leading-relaxed border-t border-gray-50 pt-4">
+                            Le concours est ouvert aux étudiants et jeunes diplômés. Les dossiers de candidature (cahier des charges technique, présentation) doivent être soumis via la plateforme avant la date limite indiquée sur la page "Projets &amp; Concours".
+                        </div>
+</details>
+<details class="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5 p-6 text-night-deep font-bold font-body">
+                            L'accès au forum est-il ouvert au grand public ?
+                            <span class="shrink-0 transition duration-300 group-open:-rotate-180 text-primary">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<div class="px-6 pb-6 text-gray-600 font-body leading-relaxed border-t border-gray-50 pt-4">
+                            Certaines journées et expositions spécifiques sont ouvertes au public sur inscription préalable gratuite. Cependant, les conférences majeures et ateliers techniques sont prioritairement réservés aux professionnels et étudiants munis d'un badge.
+                        </div>
+</details>
+</div>
+<div class="text-center mt-12">
+<a class="inline-flex items-center text-primary font-medium hover:text-accent transition-colors font-body" href="contact.html">
+                        Consulter la FAQ complète
+                        <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#063A6B] dark:bg-[#082A4D] w-full pt-16 pb-8 border-t border-blue-800">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 max-w-7xl mx-auto mb-16">
+<div class="md:col-span-1">
+<h3 class="font-headline font-extrabold text-2xl text-white mb-6">
+                    La Semaine de l'Industrie
+                </h3>
+<p class="font-body text-gray-300 text-sm mb-6 leading-relaxed">
+                    Édition 2026.<br/>
+                    L'ingénierie de précision rencontre le prestige institutionnel.
+                </p>
+<p class="font-label text-[#F0A504] text-xs uppercase tracking-widest">
+                    // INFOLETTRE
+                </p>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-headline font-bold text-white mb-4">Informations</h4>
+<ul class="space-y-3">
+<li><a class="font-body text-gray-400 hover:text-white transition-colors text-sm focus:ring-2 focus:ring-[#F0A504] outline-none rounded-sm" href="accueil.html">À propos de l'ESI</a></li>
+<li><a class="font-body text-gray-400 hover:text-white transition-colors text-sm focus:ring-2 focus:ring-[#F0A504] outline-none rounded-sm" href="accueil.html">Le Campus INP-HB</a></li>
+<li><a class="font-body text-gray-400 hover:text-white transition-colors text-sm focus:ring-2 focus:ring-[#F0A504] outline-none rounded-sm" href="contact.html">Informations pratiques</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-headline font-bold text-white mb-4">Légal</h4>
+<ul class="space-y-3">
+<li><a class="font-body text-gray-400 hover:text-white transition-colors text-sm focus:ring-2 focus:ring-[#F0A504] outline-none rounded-sm" href="mentions-legales.html">Mentions Légales</a></li>
+<li><a class="font-body text-gray-400 hover:text-white transition-colors text-sm focus:ring-2 focus:ring-[#F0A504] outline-none rounded-sm" href="mentions-legales.html">Politique de Confidentialité</a></li>
+<li><a class="font-body text-gray-400 hover:text-white transition-colors text-sm focus:ring-2 focus:ring-[#F0A504] outline-none rounded-sm" href="accueil.html">Plan du Site</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-headline font-bold text-white mb-4">Presse</h4>
+<ul class="space-y-3">
+<li><a class="font-body text-gray-400 hover:text-white transition-colors text-sm focus:ring-2 focus:ring-[#F0A504] outline-none rounded-sm" href="#">Contact Presse</a></li>
+<li><a class="font-body text-gray-400 hover:text-white transition-colors text-sm focus:ring-2 focus:ring-[#F0A504] outline-none rounded-sm" href="#">Dossier de presse (PDF)</a></li>
+</ul>
+</div>
+</div>
+<div class="px-8 max-w-7xl mx-auto border-t border-blue-800/50 pt-8 flex flex-col md:flex-row justify-between items-center text-sm font-body text-gray-400">
+<p>© 2026 ESI · INP-HB · Ministère du Commerce et de l'Industrie. Tous droits réservés.</p>
+<div class="flex space-x-4 mt-4 md:mt-0 font-label text-xs text-[#F0A504]">
+                // VERSION 2026.1
+            </div>
+</div>
+</footer>
+
+<!-- === PROTOTYPE NAV (injecté) === -->
+<style>
+#pv-fab{position:fixed;right:18px;bottom:18px;z-index:99999;background:#0F172A;color:#fff;
+border:1px solid #05549D;border-radius:9999px;padding:10px 16px;font:600 13px/1 'Inter',system-ui,sans-serif;
+cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35);display:flex;align-items:center;gap:8px}
+#pv-fab .pv-dot{width:7px;height:7px;border-radius:9999px;background:#F0A504;display:inline-block}
+#pv-panel{position:fixed;right:18px;bottom:64px;z-index:99999;width:288px;max-height:72vh;overflow:auto;
+background:#0F172A;color:#e5e7eb;border:1px solid #1e293b;border-radius:12px;padding:14px 14px 18px;
+box-shadow:0 16px 40px rgba(0,0,0,.5);display:none;font-family:'Inter',system-ui,sans-serif}
+#pv-panel.pv-open{display:block}
+#pv-panel .pv-hd{font:700 12px/1.3 'Space Grotesk','Inter',monospace;letter-spacing:.12em;text-transform:uppercase;color:#F0A504;margin:0 0 4px}
+#pv-panel .pv-sub{font-size:11px;color:#94a3b8;margin:0 0 12px}
+#pv-panel .pv-grp{font:700 10px/1 monospace;letter-spacing:.14em;text-transform:uppercase;color:#64748b;margin:14px 0 6px;border-top:1px solid #1e293b;padding-top:12px}
+#pv-panel .pv-grp:first-of-type{border-top:0;padding-top:0}
+#pv-panel .pv-lnk{display:block;padding:7px 10px;border-radius:8px;color:#e5e7eb;text-decoration:none;font-size:13px;transition:background .12s}
+#pv-panel .pv-lnk:hover{background:#1e293b;color:#fff}
+#pv-panel .pv-cur{background:#05549D;color:#fff;font-weight:600}
+@media print{#pv-fab,#pv-panel{display:none!important}}
+</style>
+<button id="pv-fab" onclick="var p=document.getElementById('pv-panel');p.classList.toggle('pv-open')">
+<span class="pv-dot"></span>Toutes les pages</button>
+<div id="pv-panel">
+<p class="pv-hd">Prototype — SI 2026</p>
+<p class="pv-sub">Naviguez entre les 26 écrans. Les liens de la navbar, du footer et les CTA sont câblés.</p>
+<div class="pv-grp">Pages publiques</div>
+<a class="pv-lnk" href="accueil.html">Accueil</a>
+<a class="pv-lnk" href="programme.html">Programme</a>
+<a class="pv-lnk" href="intervenants.html">Intervenants</a>
+<a class="pv-lnk" href="projets-concours.html">Projets &amp; Concours</a>
+<a class="pv-lnk" href="sponsoring.html">Sponsoring &amp; Partenariat</a>
+<a class="pv-lnk" href="archives.html">Archives</a>
+<a class="pv-lnk" href="inscription.html">Inscription</a>
+<a class="pv-lnk pv-cur" href="contact.html">Contact</a>
+<div class="pv-grp">Pages de détail</div>
+<a class="pv-lnk" href="detail-edition-2025.html">Détail édition 2025</a>
+<a class="pv-lnk" href="fiche-intervenant.html">Fiche intervenant</a>
+<a class="pv-lnk" href="article.html">Article d&#x27;actualité</a>
+<a class="pv-lnk" href="fiche-partenaire.html">Fiche partenaire</a>
+<div class="pv-grp">Espace compte</div>
+<a class="pv-lnk" href="confirmation-inscription.html">Confirmation d&#x27;inscription</a>
+<a class="pv-lnk" href="connexion.html">Connexion</a>
+<a class="pv-lnk" href="mot-de-passe-oublie.html">Mot de passe oublié</a>
+<a class="pv-lnk" href="reinitialisation.html">Réinitialisation</a>
+<a class="pv-lnk" href="creation-compte.html">Création de compte</a>
+<a class="pv-lnk" href="mon-espace.html">Mon espace</a>
+<div class="pv-grp">Back-office (admin)</div>
+<a class="pv-lnk" href="connexion-admin.html">Connexion admin</a>
+<a class="pv-lnk" href="admin-tableau-de-bord.html">Tableau de bord</a>
+<a class="pv-lnk" href="admin-inscriptions.html">Gestion des inscriptions</a>
+<a class="pv-lnk" href="admin-contenu.html">Gestion de contenu</a>
+<a class="pv-lnk" href="admin-candidatures.html">Candidatures &amp; jury</a>
+<a class="pv-lnk" href="admin-parametres.html">Paramètres</a>
+<div class="pv-grp">Système</div>
+<a class="pv-lnk" href="mentions-legales.html">Mentions légales</a>
+<a class="pv-lnk" href="p404.html">Page 404</a>
+</div>
+<script>
+(function(){
+ function nrm(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
+ var FLOW={
+  "se connecter":"mon-espace.html","connexion a mon espace":"mon-espace.html",
+  "creer mon compte":"mon-espace.html","valider mon inscription":"confirmation-inscription.html",
+  "finaliser mon inscription":"confirmation-inscription.html",
+  "acceder au back office":"admin-tableau-de-bord.html","se connecter au back office":"admin-tableau-de-bord.html",
+  "envoyer le lien":"connexion.html","envoyer les instructions":"connexion.html",
+  "envoyer le lien de recuperation":"connexion.html",
+  "reinitialiser mon mot de passe":"connexion.html","reinitialiser le mot de passe":"connexion.html",
+  "definir le nouveau mot de passe":"connexion.html"
+ };
+ document.addEventListener('click',function(e){
+  var el=e.target.closest('button, a[href="#"], a:not([href])');
+  if(!el||el.id==='pv-fab'||el.closest('#pv-panel'))return;
+  var c=el.cloneNode(true);
+  c.querySelectorAll('.material-symbols-outlined,.material-icons,svg,i').forEach(function(n){n.remove();});
+  var t=nrm(c.textContent);
+  if(!t)return;
+  for(var k in FLOW){ if(t===k||t.indexOf(k)!==-1){ e.preventDefault(); location.href=FLOW[k]; return; } }
+ },true);
+})();
+</script>
+<!-- === /PROTOTYPE NAV === -->
+
+</body></html>

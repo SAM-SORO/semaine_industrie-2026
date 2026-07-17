@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Archives - La Semaine de l'Industrie</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@800&amp;family=Space+Grotesk:wght@500;700&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#05549D',
+                            dark: '#033b70',
+                            light: '#0a70cc'
+                        },
+                        secondary: {
+                            DEFAULT: '#063A6B',
+                            dark: '#082A4D'
+                        },
+                        accent: {
+                            DEFAULT: '#F0A504',
+                            hover: '#d99403'
+                        },
+                        success: '#6BB848',
+                        dark: {
+                            DEFAULT: '#0F172A',
+                            light: '#333333'
+                        },
+                        light: {
+                            DEFAULT: '#F9F9F9',
+                            dark: '#EDEDED'
+                        }
+                    },
+                    fontFamily: {
+                        headline: ["Manrope", "sans-serif"],
+                        display: ["Manrope", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                        label: ["Space Grotesk", "sans-serif"],
+                        mono: ["JetBrains Mono", "monospace"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                    backgroundImage: {
+                        'blueprint': 'radial-gradient(circle at 1px 1px, rgba(255,255,255,0.05) 1px, transparent 0)',
+                        'blueprint-dark': 'radial-gradient(circle at 1px 1px, rgba(5,84,157,0.1) 1px, transparent 0)',
+                    },
+                    backgroundSize: {
+                        'blueprint': '24px 24px'
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .blueprint-pattern {
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .blueprint-pattern-dark {
+            background-image: 
+                linear-gradient(rgba(5, 84, 157, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(5, 84, 157, 0.05) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .duotone-blue {
+            filter: grayscale(100%) sepia(100%) hue-rotate(185deg) saturate(300%) brightness(0.8) contrast(1.2);
+            transition: all 0.3s ease;
+        }
+        .duotone-blue:hover {
+            filter: grayscale(0%) sepia(0%) hue-rotate(0deg) saturate(100%) brightness(1) contrast(1);
+        }
+        .duotone-blue-static {
+            filter: grayscale(100%) sepia(100%) hue-rotate(185deg) saturate(300%) brightness(0.8) contrast(1.2);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-body text-dark bg-white antialiased">
+<!-- Navigation -->
+<nav class="bg-white/90 dark:bg-[#05549D]/90 backdrop-blur-md full-width top-0 sticky shadow-sm z-50 border-b border-[#EDEDED] dark:border-[#082A4D]">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-[1200px] mx-auto z-50">
+<a class="font-headline font-extrabold text-xl text-[#05549D] dark:text-white flex items-center gap-2" href="accueil.html">
+<span class="material-symbols-outlined text-accent" style="font-variation-settings: 'FILL' 1;">precision_manufacturing</span>
+                La Semaine de l'Industrie
+            </a>
+<div class="hidden md:flex items-center gap-6">
+<a class="font-label tracking-[0.14em] uppercase text-xs text-[#05549D] dark:text-white/80 hover:text-[#F0A504] transition-all duration-300" href="accueil.html">Accueil</a>
+<a class="font-label tracking-[0.14em] uppercase text-xs text-[#05549D] dark:text-white/80 hover:text-[#F0A504] transition-all duration-300" href="programme.html">Programme</a>
+<a class="font-label tracking-[0.14em] uppercase text-xs text-[#05549D] dark:text-white/80 hover:text-[#F0A504] transition-all duration-300" href="intervenants.html">Intervenants</a>
+<a class="font-label tracking-[0.14em] uppercase text-xs text-[#05549D] dark:text-white/80 hover:text-[#F0A504] transition-all duration-300" href="projets-concours.html">Projets &amp; Concours</a>
+<a class="font-label tracking-[0.14em] uppercase text-xs text-[#05549D] dark:text-white/80 hover:text-[#F0A504] transition-all duration-300" href="sponsoring.html">Sponsoring &amp; Partenariat</a>
+<a class="font-label tracking-[0.14em] uppercase text-xs text-[#F0A504] font-bold border-b-2 border-[#F0A504] pb-1 hover:text-[#F0A504] transition-all duration-300" href="archives.html">Archives</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center gap-1 text-primary font-mono text-sm border border-primary/20 rounded px-2 py-1">
+<span class="font-bold">FR</span>
+</div>
+<a class="bg-accent text-[#2B1D00] px-6 py-2.5 rounded hover:bg-accent-hover transition-colors font-label uppercase tracking-widest text-xs font-bold shadow-sm flex items-center gap-2" href="inscription.html">
+<span>S'inscrire</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative bg-secondary pt-32 pb-24 overflow-hidden">
+<div class="absolute inset-0 blueprint-pattern opacity-30"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-secondary"></div>
+<div class="relative max-w-[1200px] mx-auto px-8 z-10">
+<div class="max-w-3xl">
+<p class="font-mono text-accent text-sm tracking-[0.14em] uppercase mb-4 flex items-center gap-2">
+<span class="w-8 h-[1px] bg-accent"></span>
+                    // MÉMOIRE DE L'ÉVÉNEMENT
+                </p>
+<h1 class="font-headline font-extrabold text-5xl md:text-7xl text-white tracking-[-0.02em] leading-tight mb-6">
+                    Archives des <span class="text-accent">éditions</span>
+</h1>
+<p class="font-body text-light-dark text-lg md:text-xl leading-relaxed max-w-2xl">
+                    Revivez les temps forts, consultez les ressources et parcourez l'historique des précédentes éditions de La Semaine de l'Industrie. Un héritage d'innovation et d'excellence.
+                </p>
+</div>
+</div>
+</header>
+<!-- Filtre d'édition -->
+<section class="bg-light py-16 border-b border-gray-200 relative">
+<div class="absolute inset-0 blueprint-pattern-dark opacity-40"></div>
+<div class="relative max-w-[1200px] mx-auto px-8 z-10">
+<div class="text-center mb-10">
+<p class="font-mono text-primary text-sm tracking-[0.14em] uppercase">
+                    // CHOISISSEZ UNE ÉDITION
+                </p>
+</div>
+<div class="flex flex-col md:flex-row justify-center gap-6">
+<!-- 2026 (Actif) -->
+<button class="bg-primary text-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 w-full md:w-64 text-center group border-2 border-primary relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-tr from-white/0 via-white/5 to-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<span class="block font-headline font-extrabold text-5xl mb-2">2026</span>
+<span class="block font-label text-accent uppercase tracking-widest text-sm">3e Édition</span>
+</button>
+<!-- 2025 (Inactif) -->
+<button class="bg-white text-primary border-2 border-primary/20 p-6 rounded-lg hover:border-primary hover:bg-primary/5 transition-all duration-300 w-full md:w-64 text-center">
+<span class="block font-headline font-extrabold text-5xl mb-2 opacity-70">2025</span>
+<span class="block font-label text-dark/60 uppercase tracking-widest text-sm">2e Édition</span>
+</button>
+<!-- 2024 (Inactif) -->
+<button class="bg-white text-primary border-2 border-primary/20 p-6 rounded-lg hover:border-primary hover:bg-primary/5 transition-all duration-300 w-full md:w-64 text-center">
+<span class="block font-headline font-extrabold text-5xl mb-2 opacity-70">2024</span>
+<span class="block font-label text-dark/60 uppercase tracking-widest text-sm">1re Édition</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Contenu Édition 2026 -->
+<main class="py-24 bg-white relative">
+<div class="max-w-[1200px] mx-auto px-8">
+<!-- En-tête de l'édition -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-32 items-center">
+<div class="lg:col-span-5 relative group rounded-xl overflow-hidden shadow-2xl">
+<div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors z-10 mix-blend-multiply"></div>
+<img class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="Official poster for the 2026 Industry Week event featuring an abstract blueprint design with prominent typography, technical gears, and architectural elements in a deep blue monochromatic palette, conveying a sense of premium industrial engineering and institutional prestige." src="https://lh3.googleusercontent.com/aida/AP1WRLtm16Q8sbU7eG9w19mpAV5AXnHBuydw9wr8Xgx3eJpXYY7yJou1ndyN_wI7HRbPK6yQuV7-g8girShm5rAFw6okcdzATyk_81-NhhUbneRdQSPTiqfHfAh7wpHsOrKoGRrbMDB9ZshYc60cHufjarCiEEgrVF-aHvifKYdncTfJloan0pzUMw6HTbS8paRNMK_zzbwSKAEcg8Nzeu5elno_TFWTgg9Orw49b40NPng3t3L2UxNtSbtas8o"/>
+</div>
+<div class="lg:col-span-7">
+<div class="flex items-center gap-4 mb-6">
+<span class="bg-primary/10 text-primary font-mono px-3 py-1 rounded text-sm font-bold">2026</span>
+<span class="font-label uppercase tracking-widest text-dark/60 text-sm">3e Édition</span>
+</div>
+<h2 class="font-headline font-extrabold text-4xl md:text-5xl text-dark tracking-tight mb-6">
+                        L'industrialisation face aux défis de 2030
+                    </h2>
+<p class="font-body text-dark-light text-lg leading-relaxed mb-10">
+                        Cette édition a marqué un tournant décisif dans notre approche des processus industriels, mettant en lumière l'intégration des nouvelles technologies et la transition vers une industrie plus durable et souveraine.
+                    </p>
+<!-- Chiffres clés -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-10">
+<div class="bg-light p-4 rounded-lg border-l-4 border-accent">
+<span class="block font-headline font-extrabold text-3xl text-primary mb-1">+2000</span>
+<span class="font-label text-xs uppercase tracking-wider text-dark/70">Participants</span>
+</div>
+<div class="bg-light p-4 rounded-lg border-l-4 border-accent">
+<span class="block font-headline font-extrabold text-3xl text-primary mb-1">+40</span>
+<span class="font-label text-xs uppercase tracking-wider text-dark/70">Entreprises</span>
+</div>
+<div class="bg-light p-4 rounded-lg border-l-4 border-accent">
+<span class="block font-headline font-extrabold text-3xl text-primary mb-1">15</span>
+<span class="font-label text-xs uppercase tracking-wider text-dark/70">Conférences</span>
+</div>
+<div class="bg-light p-4 rounded-lg border-l-4 border-accent">
+<span class="block font-headline font-extrabold text-3xl text-primary mb-1">8</span>
+<span class="font-label text-xs uppercase tracking-wider text-dark/70">Projets primés</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 bg-accent text-[#2B1D00] px-8 py-4 rounded hover:bg-accent-hover transition-colors font-label uppercase tracking-widest text-sm font-bold shadow-md" href="detail-edition-2025.html">
+<span>Voir l'édition en détail</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Galerie Photos -->
+<div class="mb-32">
+<div class="flex justify-between items-end mb-12">
+<div>
+<p class="font-mono text-primary text-sm tracking-[0.14em] uppercase mb-2">
+                            // IMMERSION VISUELLE
+                        </p>
+<h3 class="font-headline font-extrabold text-3xl text-dark">Galerie photos</h3>
+</div>
+<a class="hidden md:flex items-center gap-2 text-primary font-label uppercase tracking-widest text-sm font-bold hover:text-accent transition-colors" href="#">
+                        Voir toute la galerie
+                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+<div class="columns-1 sm:columns-2 lg:columns-4 gap-4 space-y-4">
+<!-- Photo 1 -->
+<div class="relative group overflow-hidden rounded-lg cursor-pointer break-inside-avoid">
+<div class="bg-cover bg-center w-full aspect-[4/3] duotone-blue" data-alt="A wide shot of a massive, modern concrete auditorium filled with attendees at an international engineering forum. Brilliant blue stage lighting cuts through the air, highlighting the speaker podium. The scene is processed with a sophisticated deep blue duotone filter, emphasizing institutional prestige and scale." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBOINiiuo9k1s8zkIwHBlw91JyUKmV9m5OH5rViZQrWP2hwBzg_4y7KjJ3AFlgIeJ9b9qqbom-oTgtygtyEPL11V6i6gdrW7gEqqvkstC8q4vH8N0qipwyWVQYGWaKeb305qY_nhWA0hQ0P8KVam-b3cer4PSTKBf-vkm45uDJxrFxCkdHFt2Mrq1jtZV3F4OgYDUJMPC2pjvpbYyPSu6JjPmgbTzgObB2MjyQ3eqpaBIXBGNXGB5FmZQO3Nifn1vzk0abG6D-BxO8a')"></div>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">search</span>
+</div>
+</div>
+<!-- Photo 2 -->
+<div class="relative group overflow-hidden rounded-lg cursor-pointer break-inside-avoid">
+<div class="bg-cover bg-center w-full aspect-[3/4] duotone-blue" data-alt="Close up of two engineers in business attire deeply engaged in a technical discussion over a blueprint displayed on a digital tablet at an exhibition stand. The image features a deep blue duotone aesthetic with high contrast, conveying professionalism and innovation." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCZ-Yj5s896cfycKCRsmHArjsriG_4yxr2bQS-DxYIMsXzVrfSim045-w3lpsUXG_YoA9mFTmJJQgRj5TUWrVpJDVtA5-VygJ1YzS--cREFeSwLftFfZdIU89RFzZGN0pb8h9Q2Bm2WvswSTfRHd8_E972BLRl8WJUvm99fXcahn7VK55sw6RsqdW4XbufPApy-iXeqOX4HSR7bUxICuiGgsLH9r0XBFs0EdvcM4L2ugJCnT_AnLN7rIKWiLyzrLLH4HE_UDwKpZfc2')"></div>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">search</span>
+</div>
+</div>
+<!-- Photo 3 -->
+<div class="relative group overflow-hidden rounded-lg cursor-pointer break-inside-avoid">
+<div class="bg-cover bg-center w-full aspect-square duotone-blue" data-alt="A dynamic shot of a panel discussion featuring industry leaders seated on a modern stage. The background shows a subtle, high-tech grid pattern. The image is rendered in a premium blue duotone style, highlighting the serious, academic nature of the event." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_zH8fFM7Fk8dEpehj-CZ5YSTtieg6VbIdEdH_GwUFvBNvnZWSeMbJZ65lW-3TYmTIkLifI2hBhaj63E27o2KQHKTIwGkXokFbKF0qbZG3gmf47wRQp3wFokG8og4S5qHdV8HHAFe9e0IdbmpmV6pdFPlCniIOxRpLQRd1z-yX_EXB4WK5RY0LLaHWH7W7ou7Xyu84hjnQwsvTlfCeYHRMal5OWvGCbBxT6oMuh5U5v97oUTL_ZibcBpaZwUf_5BYTF10kFCdAFjul')"></div>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">search</span>
+</div>
+</div>
+<!-- Photo 4 -->
+<div class="relative group overflow-hidden rounded-lg cursor-pointer break-inside-avoid">
+<div class="bg-cover bg-center w-full aspect-[4/5] duotone-blue" data-alt="A sleek, modern trophy awarded at an engineering competition, displayed on a glowing pedestal. The background is softly blurred. The entire scene uses a sophisticated blue monochromatic palette to align with the event's institutional branding." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAeil8fESEsgUNMRVEKum5WTkuCWUZSe9XuTQmODnoe4cjcq6UgjWyYyICx53xBkGjxrYgfIhdoWg5XneClZFhneVQExLQY_vCoOaB_wt4yj1o90uywItD46UKraeOE0kf5a0BLJfDwgt8J3X6UVl8pxm2WI-ZrisN-gtRkZR6F_bh5BDBHTUGFXAyWpQdTTmvwuLPWthGqGA-C9ugVx5SG6aA5-ZL3fOP5Rgcf3uXI4MylAM9NQC5BrTUkNNp_-g9FIiSts5zyX-Sg')"></div>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">search</span>
+</div>
+</div>
+<!-- Photo 5 -->
+<div class="relative group overflow-hidden rounded-lg cursor-pointer break-inside-avoid">
+<div class="bg-cover bg-center w-full aspect-[16/9] duotone-blue" data-alt="Students interacting with a high-tech robotic arm demonstrator in a brightly lit exhibition hall. The image is treated with a blue duotone filter, emphasizing precision engineering and technological advancement within an academic setting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_ote64HJsjBVwSqTFx4OPe-fq6JjnMEggHxd1Ao5l-zwxwlo10PWfUJFIV6hA872CMXyHukUkv2l1GPfnPZqH7A9fPtIISr_7iA1ScLK1vFOPqynUa_v7sN8cbC5VmhwQvki_IqOa5cQFUn2Ug1793BlQkEnCJ9hF-DNmF9X_KRINyTj91fcofVAOMJDp4KHUcbaojcOeIZEbaz5lHEdM847V3Mycwc4XaMayZfTXSvho2WhuFm4RnZB0Euy0o5VeKLUYpdJx8EVF')"></div>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">search</span>
+</div>
+</div>
+<!-- Photo 6 -->
+<div class="relative group overflow-hidden rounded-lg cursor-pointer break-inside-avoid">
+<div class="bg-cover bg-center w-full aspect-[3/2] duotone-blue" data-alt="A wide architectural shot of the exterior of a brutalist engineering school building at dusk, with attendees milling about the entrance. The image is styled in a deep, moody blue duotone, conveying institutional gravitas and scale." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDWgAV7TSTqdYySoQ827w73NFhO3qbYyBO83GHrVEHpzlgN-GEqH-0stdNwvgrwXnIvC7C-xuSM7QcVcHMCtloRem0E1wJ2JMhOLQAvvUVGoYNxKskQgZpIqXSs4pPend8lWgj5oXnmCHg0k78R-Kuu-pnmJ7J0QeLQCGZzrTa86AxVIGKm8uewlm_EBg5-xoXCUogMrt36D91Gsoigpq12ol5M78-YOYTJYmhUSLC3Crpzq_fQymUc-9X0MaNxYylic2F0r_FKn-fd')"></div>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">search</span>
+</div>
+</div>
+<!-- Photo 7 -->
+<div class="relative group overflow-hidden rounded-lg cursor-pointer break-inside-avoid">
+<div class="bg-cover bg-center w-full aspect-square duotone-blue" data-alt="Close up of a speaker's hands gesturing passionately during a keynote address, with out-of-focus audience members in the foreground. The image uses a high-contrast blue duotone filter to create a dramatic, professional atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhAacvbIwhD9LbfXGIB2p4r2o-h1Vgm6_vNWkA_V5b8wa6X6WhCdAS0iUpuZYIG75fZk8JtYMLtpNNky-gdmXOqYZMvrEC9c4ciddeDsFqm518WnkbX5I3S5y9Si3RGjwzKWqAzP0p2CGiRr3Q9v4Pgqy2CxVQgWvMlaIEw4G1O1TNqIvLOs1Yn4mLwjWbcfDWGjG9IhwCT6gjVfEpSKyAtwVjguLsfAW9hpQf9bjNwzpzX9-aGTsaRsNsG3Cqo2S3Xndckh8odWq5')"></div>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">search</span>
+</div>
+</div>
+<!-- Photo 8 -->
+<div class="relative group overflow-hidden rounded-lg cursor-pointer break-inside-avoid">
+<div class="bg-cover bg-center w-full aspect-[4/3] duotone-blue" data-alt="A high-angle view of a bustling networking session in a modern atrium, with geometric light fixtures overhead. The scene is rendered in a premium blue duotone aesthetic, highlighting the connection between industry professionals and students." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDY50d2Q4I0LQMdZr3sXNC5eW1bwdQyxsze8UTECQ5AaeC1T5CzOkENJNDuyRhAj9MD7tFT8wjzD5wCzqUe_CK2elYkw8SmoTzXWHfK5QdhrJLR6XNr-dJukSa8TBuxXAK8xLOlCyQ6j4JS1p4vFqp-mkfHuvk9GXMVJrN8MvQyF0HnEBEM7YcFg5D0LoCQPIVGNZq3CMuKmsAkKdRuCkytj_aGgExIPW3xnxTWdZD-iO9yjqRQQq3vXMZWtaHL5ONvAJGW7FrLOBaT')"></div>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">search</span>
+</div>
+</div>
+</div>
+<div class="mt-8 text-center md:hidden">
+<a class="inline-flex items-center gap-2 border-2 border-primary text-primary px-6 py-3 rounded hover:bg-primary/5 transition-colors font-label uppercase tracking-widest text-sm font-bold" href="#">
+                        Voir toute la galerie
+                    </a>
+</div>
+</div>
+<!-- Galerie Vidéos -->
+<div class="mb-32">
+<div class="mb-12">
+<p class="font-mono text-primary text-sm tracking-[0.14em] uppercase mb-2">
+                        // REVIVRE LES ÉCHANGES
+                    </p>
+<h3 class="font-headline font-extrabold text-3xl text-dark">Galerie vidéos</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Video 1 -->
+<div class="group cursor-pointer">
+<div class="relative rounded-lg overflow-hidden mb-4 aspect-video bg-dark">
+<div class="absolute inset-0 bg-cover bg-center duotone-blue-static opacity-60 group-hover:opacity-80 transition-opacity" data-alt="Thumbnail for a video featuring a keynote speaker on a massive stage with a large digital screen behind them displaying technical diagrams. The image has a blue duotone overlay and a dark vignette to focus attention." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCpMmKeFApq4DTM-yIS67barWI9QNcdHaiZmbqJOpGyLi843W7HrvFjObdklPKpOHbBQuKyWM51CfFBZteLpNSISqpHkWTCAM9HEzSHso-a-O-Kt2IbbxGKsVSUJW6t9qz8NbeOiGj_eD3J9g2ifk3-CChUeXRq4-_fPdMaZzDnejdxzSZtg0PH6DhuIlWiY_yWhdkGU7Q9Q0GRuze8Zu2l7SG7EvItXg8JmB1OfbtnRjjKEFCS_qCNl2cajI1XBmH0DzSO4auZm-gx')"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg">
+<span class="material-symbols-outlined text-[#2B1D00] text-3xl ml-1" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+<h4 class="font-headline font-bold text-lg text-dark group-hover:text-primary transition-colors">Cérémonie d'ouverture officielle</h4>
+<p class="font-mono text-xs text-dark/60 mt-2">1H 45MIN // PLÉNIÈRE</p>
+</div>
+<!-- Video 2 -->
+<div class="group cursor-pointer">
+<div class="relative rounded-lg overflow-hidden mb-4 aspect-video bg-dark">
+<div class="absolute inset-0 bg-cover bg-center duotone-blue-static opacity-60 group-hover:opacity-80 transition-opacity" data-alt="Thumbnail for a panel discussion video showing three experts seated in sleek modern chairs against a dark blue background with subtle grid lines. The image is styled with a premium blue monochromatic filter." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsZnsEgHR8w28oAjfoBU_A2Zn77kDORe4hrQjNDhfHQPglLP6Nn-B9lXFaGNbvgnRMwqoShEeAg99p4kRGa1nVDoZnFv6iiUn9tnk0r8MwgHoLpX5pNNMquTdf7wAjn8ncJwM6aW7RKDC_qkIoVFedGVcvQY2vrL4xn3J4sTBtQthO3zX1U1OWIUxI_rKPyhg3EB9fqHW0gXzR_6n_KNhw4DQ-0ojhllkL-lqWCDThJCoVx9CkAjyh5fVWlB6FOmPdS6t9C1rmw0C8')"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg">
+<span class="material-symbols-outlined text-[#2B1D00] text-3xl ml-1" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+<h4 class="font-headline font-bold text-lg text-dark group-hover:text-primary transition-colors">Panel : Souveraineté énergétique</h4>
+<p class="font-mono text-xs text-dark/60 mt-2">52 MIN // CONFÉRENCE</p>
+</div>
+<!-- Video 3 -->
+<div class="group cursor-pointer">
+<div class="relative rounded-lg overflow-hidden mb-4 aspect-video bg-dark">
+<div class="absolute inset-0 bg-cover bg-center duotone-blue-static opacity-60 group-hover:opacity-80 transition-opacity" data-alt="Thumbnail for a video showing an award ceremony, with students holding a large ceremonial check on stage under bright spotlights. The scene is processed with a dark blue duotone effect for a cinematic feel." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDpUNV8gMJNCQyw8ZgOyOooSHT7OJF6ZScbHDY9bdnnlNQdBoSTyG5uIROOf2mDxomNYSoAki2l52LuaKtQkPK7WVHA_zxphILZ5iQ6_btiL3FRvmLEolUrsAuxxaxVHgxPzmCKmjCjOBBpnRNQcBUFD-Pk7GoBtBffW2s_ODK35Um9nofVEDR167QqZ4HN96fQdFbL0E1Oz5FkEDSpRe5alZatAdW8c-JhhYhrOfQ5FgHtG7CBVEXXY9FNm6EW-Tbbbo14-r04hVNw')"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg">
+<span class="material-symbols-outlined text-[#2B1D00] text-3xl ml-1" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+<h4 class="font-headline font-bold text-lg text-dark group-hover:text-primary transition-colors">Remise des prix Innovation ESI</h4>
+<p class="font-mono text-xs text-dark/60 mt-2">34 MIN // CLÔTURE</p>
+</div>
+</div>
+</div>
+<!-- Moments Forts & Ressources (Grid layout) -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-16">
+<!-- Moments Forts -->
+<div>
+<div class="mb-8">
+<p class="font-mono text-primary text-sm tracking-[0.14em] uppercase mb-2">
+                            // HIGHLIGHTS
+                        </p>
+<h3 class="font-headline font-extrabold text-3xl text-dark">Moments forts</h3>
+</div>
+<div class="space-y-6">
+<!-- Carte 1 -->
+<div class="flex gap-6 items-start group">
+<div class="w-32 h-32 shrink-0 rounded-lg overflow-hidden bg-light">
+<div class="w-full h-full bg-cover bg-center duotone-blue-static group-hover:scale-110 transition-transform duration-500" data-alt="A close up of hands signing a formal document with an elegant pen on a polished wooden table. The image is rendered in a sharp, high-contrast blue duotone, emphasizing formal agreements and institutional partnerships." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDk4_Id1FspqmIfte9PzJXhY0uf-lR_fBu7kzm6CvkNFYq0F0XWsMDwFTYzAGJyt1uoH2hhtsspuM2h8KpRz2vQw7-2lU1onK2YS38PAq1_ApOqYbX6Enub9YiN3CRXHyTSfq82kpP8OGqKlIUAoP_F4CfllGnvEMKB0V_PyA8BCcbKRWvMwDBJpdLi6vPKWKh9yeIqkHY2LfzYRxurteIjD77HgzY8rZgeRvkj8Gmk20ZkP6_q78Qg-3YfI8dhOW55Yo_nplJFa0Za')"></div>
+</div>
+<div>
+<h4 class="font-headline font-bold text-xl text-dark mb-2 group-hover:text-primary transition-colors">Signature convention de partenariat</h4>
+<p class="font-body text-dark/70 text-sm line-clamp-2 mb-3">Accord historique entre l'INP-HB et les leaders du secteur minier pour la création d'un nouveau laboratoire de recherche appliquée.</p>
+<a class="text-primary font-label text-xs uppercase tracking-widest font-bold flex items-center gap-1 hover:text-accent transition-colors" href="article.html">
+                                    Lire l'article <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Carte 2 -->
+<div class="flex gap-6 items-start group">
+<div class="w-32 h-32 shrink-0 rounded-lg overflow-hidden bg-light">
+<div class="w-full h-full bg-cover bg-center duotone-blue-static group-hover:scale-110 transition-transform duration-500" data-alt="A vibrant exhibition hall seen from a high angle, focusing on a specific tech-heavy booth with large screens and interactive displays. The scene uses a deep blue monochromatic palette to maintain brand consistency." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAMcLhLjindXCXoROhRx1bQik3u0RxNaKS-lLyXs5tyMf3wbm0XFr47AnSaZlavUwCSEX4HnpaXN7QW4ZqGOqWMzbW81JzMpRdg1a8Tc4pzjv2pRFJYf0vWtxk3Zo1XnRSLLB1Pm17QtMY_MKJnlVUayqqdtQhvTE5Di0zeKyfbvv9oEpKis9YRDV0_M33NrgikFppO9ezHZEhZMKJm1cUmE8Udw0krj-BQHfeUOk3aYGGciSZVrgvsjpldqPlv7BTRkoaO7PtkeDx0')"></div>
+</div>
+<div>
+<h4 class="font-headline font-bold text-xl text-dark mb-2 group-hover:text-primary transition-colors">Inauguration du village technologique</h4>
+<p class="font-body text-dark/70 text-sm line-clamp-2 mb-3">Ouverture de l'espace d'exposition regroupant plus de 40 entreprises présentant leurs dernières innovations industrielles.</p>
+<a class="text-primary font-label text-xs uppercase tracking-widest font-bold flex items-center gap-1 hover:text-accent transition-colors" href="article.html">
+                                    Lire l'article <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Carte 3 -->
+<div class="flex gap-6 items-start group">
+<div class="w-32 h-32 shrink-0 rounded-lg overflow-hidden bg-light">
+<div class="w-full h-full bg-cover bg-center duotone-blue-static group-hover:scale-110 transition-transform duration-500" data-alt="A portrait of an esteemed keynote speaker addressing the audience from a podium, captured in a dramatic, low-key lighting setup. The image features the signature blue duotone treatment of the event's visual identity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAFDRW4kQ3Lrwg7tzxJ4ITKbd2bNQtiWfzJG4B4Ow00rgKIeHaDEAtbKdTmoVocYuFbgeAoP3yDsq4ARQr1TKYuhWb9_4AVedQNKHsD4HGeHCaZynCm-biuVeaHg-849KG2X75gMmxWZTt8BKeH365_oAuTuaPwClujJASBc6wyQ_5_gARmhpX3FtbnTkGqknjewQ57pA65-WYoNhjjhA1KV65KpmrqJ5og_7CiLWQ7oPfI7Nuf0Ht6jGjr3pbeDTpHPssqJLU5utU2')"></div>
+</div>
+<div>
+<h4 class="font-headline font-bold text-xl text-dark mb-2 group-hover:text-primary transition-colors">Keynote d'ouverture inspirante</h4>
+<p class="font-body text-dark/70 text-sm line-clamp-2 mb-3">Intervention remarquée sur l'avenir de l'intelligence artificielle dans les processus de production manufacturière.</p>
+<a class="text-primary font-label text-xs uppercase tracking-widest font-bold flex items-center gap-1 hover:text-accent transition-colors" href="article.html">
+                                    Lire l'article <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Ressources -->
+<div>
+<div class="mb-8">
+<p class="font-mono text-primary text-sm tracking-[0.14em] uppercase mb-2">
+                            // TÉLÉCHARGEMENTS
+                        </p>
+<h3 class="font-headline font-extrabold text-3xl text-dark">Ressources de l'édition</h3>
+<p class="font-body text-dark/60 text-sm mt-2 italic">Documents et ressources d'illustration à disposition.</p>
+</div>
+<div class="space-y-4">
+<!-- Doc 1 -->
+<div class="bg-light border border-gray-200 rounded-lg p-5 flex items-center justify-between hover:border-primary/30 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-white rounded shadow-sm flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">picture_as_pdf</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-dark group-hover:text-primary transition-colors">Rapport d'activité 2026</h4>
+<p class="font-mono text-xs text-dark/50 mt-1">PDF // 4.2 MB // 32 PAGES</p>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center text-dark/70 hover:bg-primary hover:text-white hover:border-primary transition-all">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+<!-- Doc 2 -->
+<div class="bg-light border border-gray-200 rounded-lg p-5 flex items-center justify-between hover:border-primary/30 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-white rounded shadow-sm flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">picture_as_pdf</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-dark group-hover:text-primary transition-colors">Livre blanc des conférences</h4>
+<p class="font-mono text-xs text-dark/50 mt-1">PDF // 8.5 MB // 64 PAGES</p>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center text-dark/70 hover:bg-primary hover:text-white hover:border-primary transition-all">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+<!-- Doc 3 -->
+<div class="bg-light border border-gray-200 rounded-lg p-5 flex items-center justify-between hover:border-primary/30 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-white rounded shadow-sm flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">photo_library</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-dark group-hover:text-primary transition-colors">Kit presse &amp; visuels</h4>
+<p class="font-mono text-xs text-dark/50 mt-1">ZIP // 156 MB // HD IMAGES</p>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center text-dark/70 hover:bg-primary hover:text-white hover:border-primary transition-all">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+</div>
+<!-- Affiches (mini section within layout) -->
+<div class="mt-12">
+<h4 class="font-headline font-bold text-xl text-dark mb-6">Affiches officielles</h4>
+<div class="flex gap-4">
+<div class="relative group w-32 shrink-0">
+<img class="w-full rounded shadow-sm" data-alt="Official 2026 vertical poster thumbnail" src="https://lh3.googleusercontent.com/aida/AP1WRLtm16Q8sbU7eG9w19mpAV5AXnHBuydw9wr8Xgx3eJpXYY7yJou1ndyN_wI7HRbPK6yQuV7-g8girShm5rAFw6okcdzATyk_81-NhhUbneRdQSPTiqfHfAh7wpHsOrKoGRrbMDB9ZshYc60cHufjarCiEEgrVF-aHvifKYdncTfJloan0pzUMw6HTbS8paRNMK_zzbwSKAEcg8Nzeu5elno_TFWTgg9Orw49b40NPng3t3L2UxNtSbtas8o"/>
+<div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity rounded flex items-center justify-center">
+<button class="text-white hover:text-accent">
+<span class="material-symbols-outlined text-3xl">download</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bloc CTA Final -->
+<section class="relative bg-secondary py-24 overflow-hidden">
+<div class="absolute inset-0 blueprint-pattern opacity-20"></div>
+<div class="relative max-w-[800px] mx-auto px-8 z-10 text-center">
+<span class="material-symbols-outlined text-accent text-5xl mb-6" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<h2 class="font-headline font-extrabold text-4xl md:text-5xl text-white mb-6">
+                Vivez la prochaine édition
+            </h2>
+<p class="font-body text-white/80 text-lg mb-10 max-w-2xl mx-auto">
+                Ne manquez pas le prochain grand rendez-vous de l'ingénierie et de l'industrie. Réservez votre place dès maintenant.
+            </p>
+<div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+<a class="w-full sm:w-auto bg-accent text-[#2B1D00] px-8 py-4 rounded hover:bg-accent-hover transition-colors font-label uppercase tracking-widest text-sm font-bold shadow-lg flex items-center justify-center gap-2" href="inscription.html">
+<span>S'inscrire</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<a class="w-full sm:w-auto bg-transparent border-2 border-white/30 text-white px-8 py-4 rounded hover:border-white hover:bg-white/5 transition-colors font-label uppercase tracking-widest text-sm font-bold flex items-center justify-center gap-2" href="programme.html">
+<span>Voir le programme</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#063A6B] dark:bg-[#082A4D] full-width py-16 border-t border-white/10 flat no shadows">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1200px] mx-auto px-8">
+<!-- Logo & About -->
+<div class="col-span-1 md:col-span-1">
+<a class="font-headline font-extrabold text-lg text-white mb-6 block flex items-center gap-2" href="accueil.html">
+<span class="material-symbols-outlined text-[#F0A504]" style="font-variation-settings: 'FILL' 1;">precision_manufacturing</span>
+                    La Semaine de l'Industrie
+                </a>
+<p class="font-body text-[#EDEDED] text-sm leading-relaxed mb-6">
+                    L'événement de référence de l'ingénierie et de l'innovation industrielle en Côte d'Ivoire.
+                </p>
+<div class="flex items-center gap-4">
+<!-- Social icons placeholders -->
+<a class="w-8 h-8 rounded bg-white/10 flex items-center justify-center text-white hover:bg-[#F0A504] hover:text-[#2B1D00] transition-colors focus:ring-2 focus:ring-[#F0A504]" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+</div>
+</div>
+<!-- Navigation Links -->
+<div class="col-span-1">
+<h4 class="font-headline font-bold text-white mb-6 uppercase tracking-wider text-sm">Liens utiles</h4>
+<ul class="space-y-3">
+<li><a class="font-label text-[#F0A504] text-sm uppercase tracking-wider focus:ring-2 focus:ring-[#F0A504]" href="mentions-legales.html">Mentions Légales</a></li>
+<li><a class="font-label text-[#EDEDED] hover:text-[#F0A504] transition-colors text-sm uppercase tracking-wider focus:ring-2 focus:ring-[#F0A504]" href="mentions-legales.html">Politique de Confidentialité</a></li>
+<li><a class="font-label text-[#EDEDED] hover:text-[#F0A504] transition-colors text-sm uppercase tracking-wider focus:ring-2 focus:ring-[#F0A504]" href="contact.html">Contact</a></li>
+<li><a class="font-label text-[#EDEDED] hover:text-[#F0A504] transition-colors text-sm uppercase tracking-wider focus:ring-2 focus:ring-[#F0A504]" href="accueil.html">Plan du Site</a></li>
+</ul>
+</div>
+<!-- Newsletter -->
+<div class="col-span-1 md:col-span-2">
+<h4 class="font-headline font-bold text-white mb-6 uppercase tracking-wider text-sm">Restez informé</h4>
+<p class="font-body text-[#EDEDED] text-sm mb-4">Inscrivez-vous pour recevoir les dernières actualités de l'événement.</p>
+<form class="flex gap-2">
+<input class="bg-white/5 border border-white/20 rounded px-4 py-2 text-white placeholder:text-white/50 focus:outline-none focus:ring-2 focus:ring-[#F0A504] focus:border-transparent w-full font-body text-sm" placeholder="Adresse email" type="email"/>
+<button class="bg-[#F0A504] text-[#2B1D00] px-4 py-2 rounded font-label uppercase text-xs font-bold hover:bg-[#d99403] transition-colors focus:ring-2 focus:ring-white" type="submit">
+                        S'abonner
+                    </button>
+</form>
+</div>
+</div>
+<!-- Copyright -->
+<div class="max-w-[1200px] mx-auto px-8 mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body text-[#EDEDED] text-xs">
+                © 2026 ESI · INP-HB · Ministère du Commerce et de l'Industrie. Tous droits réservés.
+            </p>
+<p class="font-mono text-white/30 text-xs uppercase tracking-widest">
+                // SYSTEME_OPERATIONNEL_ACTIF
+            </p>
+</div>
+</footer>
+
+<!-- === PROTOTYPE NAV (injecté) === -->
+<style>
+#pv-fab{position:fixed;right:18px;bottom:18px;z-index:99999;background:#0F172A;color:#fff;
+border:1px solid #05549D;border-radius:9999px;padding:10px 16px;font:600 13px/1 'Inter',system-ui,sans-serif;
+cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35);display:flex;align-items:center;gap:8px}
+#pv-fab .pv-dot{width:7px;height:7px;border-radius:9999px;background:#F0A504;display:inline-block}
+#pv-panel{position:fixed;right:18px;bottom:64px;z-index:99999;width:288px;max-height:72vh;overflow:auto;
+background:#0F172A;color:#e5e7eb;border:1px solid #1e293b;border-radius:12px;padding:14px 14px 18px;
+box-shadow:0 16px 40px rgba(0,0,0,.5);display:none;font-family:'Inter',system-ui,sans-serif}
+#pv-panel.pv-open{display:block}
+#pv-panel .pv-hd{font:700 12px/1.3 'Space Grotesk','Inter',monospace;letter-spacing:.12em;text-transform:uppercase;color:#F0A504;margin:0 0 4px}
+#pv-panel .pv-sub{font-size:11px;color:#94a3b8;margin:0 0 12px}
+#pv-panel .pv-grp{font:700 10px/1 monospace;letter-spacing:.14em;text-transform:uppercase;color:#64748b;margin:14px 0 6px;border-top:1px solid #1e293b;padding-top:12px}
+#pv-panel .pv-grp:first-of-type{border-top:0;padding-top:0}
+#pv-panel .pv-lnk{display:block;padding:7px 10px;border-radius:8px;color:#e5e7eb;text-decoration:none;font-size:13px;transition:background .12s}
+#pv-panel .pv-lnk:hover{background:#1e293b;color:#fff}
+#pv-panel .pv-cur{background:#05549D;color:#fff;font-weight:600}
+@media print{#pv-fab,#pv-panel{display:none!important}}
+</style>
+<button id="pv-fab" onclick="var p=document.getElementById('pv-panel');p.classList.toggle('pv-open')">
+<span class="pv-dot"></span>Toutes les pages</button>
+<div id="pv-panel">
+<p class="pv-hd">Prototype — SI 2026</p>
+<p class="pv-sub">Naviguez entre les 26 écrans. Les liens de la navbar, du footer et les CTA sont câblés.</p>
+<div class="pv-grp">Pages publiques</div>
+<a class="pv-lnk" href="accueil.html">Accueil</a>
+<a class="pv-lnk" href="programme.html">Programme</a>
+<a class="pv-lnk" href="intervenants.html">Intervenants</a>
+<a class="pv-lnk" href="projets-concours.html">Projets &amp; Concours</a>
+<a class="pv-lnk" href="sponsoring.html">Sponsoring &amp; Partenariat</a>
+<a class="pv-lnk pv-cur" href="archives.html">Archives</a>
+<a class="pv-lnk" href="inscription.html">Inscription</a>
+<a class="pv-lnk" href="contact.html">Contact</a>
+<div class="pv-grp">Pages de détail</div>
+<a class="pv-lnk" href="detail-edition-2025.html">Détail édition 2025</a>
+<a class="pv-lnk" href="fiche-intervenant.html">Fiche intervenant</a>
+<a class="pv-lnk" href="article.html">Article d&#x27;actualité</a>
+<a class="pv-lnk" href="fiche-partenaire.html">Fiche partenaire</a>
+<div class="pv-grp">Espace compte</div>
+<a class="pv-lnk" href="confirmation-inscription.html">Confirmation d&#x27;inscription</a>
+<a class="pv-lnk" href="connexion.html">Connexion</a>
+<a class="pv-lnk" href="mot-de-passe-oublie.html">Mot de passe oublié</a>
+<a class="pv-lnk" href="reinitialisation.html">Réinitialisation</a>
+<a class="pv-lnk" href="creation-compte.html">Création de compte</a>
+<a class="pv-lnk" href="mon-espace.html">Mon espace</a>
+<div class="pv-grp">Back-office (admin)</div>
+<a class="pv-lnk" href="connexion-admin.html">Connexion admin</a>
+<a class="pv-lnk" href="admin-tableau-de-bord.html">Tableau de bord</a>
+<a class="pv-lnk" href="admin-inscriptions.html">Gestion des inscriptions</a>
+<a class="pv-lnk" href="admin-contenu.html">Gestion de contenu</a>
+<a class="pv-lnk" href="admin-candidatures.html">Candidatures &amp; jury</a>
+<a class="pv-lnk" href="admin-parametres.html">Paramètres</a>
+<div class="pv-grp">Système</div>
+<a class="pv-lnk" href="mentions-legales.html">Mentions légales</a>
+<a class="pv-lnk" href="p404.html">Page 404</a>
+</div>
+<script>
+(function(){
+ function nrm(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
+ var FLOW={
+  "se connecter":"mon-espace.html","connexion a mon espace":"mon-espace.html",
+  "creer mon compte":"mon-espace.html","valider mon inscription":"confirmation-inscription.html",
+  "finaliser mon inscription":"confirmation-inscription.html",
+  "acceder au back office":"admin-tableau-de-bord.html","se connecter au back office":"admin-tableau-de-bord.html",
+  "envoyer le lien":"connexion.html","envoyer les instructions":"connexion.html",
+  "envoyer le lien de recuperation":"connexion.html",
+  "reinitialiser mon mot de passe":"connexion.html","reinitialiser le mot de passe":"connexion.html",
+  "definir le nouveau mot de passe":"connexion.html"
+ };
+ document.addEventListener('click',function(e){
+  var el=e.target.closest('button, a[href="#"], a:not([href])');
+  if(!el||el.id==='pv-fab'||el.closest('#pv-panel'))return;
+  var c=el.cloneNode(true);
+  c.querySelectorAll('.material-symbols-outlined,.material-icons,svg,i').forEach(function(n){n.remove();});
+  var t=nrm(c.textContent);
+  if(!t)return;
+  for(var k in FLOW){ if(t===k||t.indexOf(k)!==-1){ e.preventDefault(); location.href=FLOW[k]; return; } }
+ },true);
+})();
+</script>
+<!-- === /PROTOTYPE NAV === -->
+
+</body></html>

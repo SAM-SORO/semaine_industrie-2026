@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projets &amp; Concours - Semaine de l'Industrie 2026</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#05549D',
+                            dark: '#082A4D',
+                            container: '#063A6B'
+                        },
+                        accent: {
+                            DEFAULT: '#F0A504',
+                            foreground: '#2B1D00'
+                        },
+                        secondary: {
+                            DEFAULT: '#6BB848'
+                        },
+                        neutral: {
+                            DEFAULT: '#0F172A',
+                            muted: '#333333',
+                            light: '#F9F9F9',
+                            border: '#EDEDED'
+                        }
+                    },
+                    fontFamily: {
+                        headline: ["Manrope", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                        label: ["Space Grotesk", "sans-serif"],
+                        mono: ["JetBrains Mono", "monospace"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        .blueprint-bg {
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="font-body text-neutral bg-white antialiased">
+<!-- TopNavBar -->
+<nav class="bg-white/90 dark:bg-[#05549D]/90 backdrop-blur-md w-full top-0 sticky border-b border-[#EDEDED]/20 shadow-sm z-50">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-headline font-extrabold text-[#05549D] dark:text-white tracking-tighter">
+                Semaine de l'Industrie
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-label tracking-widest uppercase text-[#0F172A] dark:text-white/80 font-medium hover:text-[#05549D] dark:hover:text-[#F0A504] transition-colors" href="accueil.html">Accueil</a>
+<a class="font-label tracking-widest uppercase text-[#0F172A] dark:text-white/80 font-medium hover:text-[#05549D] dark:hover:text-[#F0A504] transition-colors" href="programme.html">Programme</a>
+<a class="font-label tracking-widest uppercase text-[#0F172A] dark:text-white/80 font-medium hover:text-[#05549D] dark:hover:text-[#F0A504] transition-colors" href="intervenants.html">Intervenants</a>
+<a class="font-label tracking-widest uppercase text-[#F0A504] font-bold border-b-2 border-[#F0A504] pb-1" href="projets-concours.html">Projets &amp; Concours</a>
+<a class="font-label tracking-widest uppercase text-[#0F172A] dark:text-white/80 font-medium hover:text-[#05549D] dark:hover:text-[#F0A504] transition-colors" href="sponsoring.html">Sponsoring &amp; Partenariat</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="font-label tracking-widest uppercase text-sm font-bold text-[#0F172A] dark:text-white/80 hover:text-[#F0A504] transition-colors">FR</button>
+<button class="bg-accent text-accent-foreground font-label tracking-widest uppercase text-sm font-bold px-6 py-2 rounded scale-95 active:scale-90 transition-transform hover:bg-[#F0A504] hover:text-[#2B1D00] hover:opacity-90">
+                    S'inscrire
+                </button>
+</div>
+</div>
+</nav>
+<!-- HERO Section -->
+<section class="relative bg-primary-dark pt-32 pb-40 overflow-hidden">
+<div class="absolute inset-0 blueprint-bg opacity-30"></div>
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-20 bg-gradient-to-l from-primary to-transparent"></div>
+<div class="max-w-7xl mx-auto px-8 relative z-10">
+<div class="max-w-3xl">
+<div class="font-mono text-accent tracking-[0.14em] uppercase text-sm mb-6 flex items-center">
+<span class="mr-2">//</span> CONCOURS D'INNOVATION
+                </div>
+<h1 class="font-headline font-extrabold text-white text-5xl md:text-7xl tracking-tighter mb-8 leading-tight">
+                    Projets &amp; Concours
+                </h1>
+<p class="font-body text-white/80 text-xl mb-12 max-w-2xl leading-relaxed">
+                    Étudiants, chercheurs et jeunes entrepreneurs : présentez vos solutions pour l'industrie ivoirienne de demain et accélérez votre développement.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-accent text-accent-foreground font-label uppercase tracking-widest text-sm font-bold px-8 py-4 rounded hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                        Déposer ma candidature
+                    </button>
+<button class="border-2 border-white text-white font-label uppercase tracking-widest text-sm font-bold px-8 py-4 rounded hover:bg-white hover:text-primary-dark transition-all duration-300">
+                        Télécharger le règlement
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- PRESENTATION Section -->
+<section class="py-24 bg-white relative">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
+<div>
+<div class="font-mono text-primary tracking-[0.14em] uppercase text-sm mb-4">
+                        // LE CONCOURS
+                    </div>
+<h2 class="font-headline font-extrabold text-primary text-4xl tracking-tighter mb-6">
+                        Un tremplin pour l'innovation industrielle
+                    </h2>
+<p class="font-body text-neutral-muted text-lg mb-6 leading-relaxed">
+                        Le concours d'innovation de la Semaine de l'Industrie 2026 vise à identifier, soutenir et récompenser les projets les plus prometteurs pour la transformation de notre tissu industriel.
+                    </p>
+<p class="font-body text-neutral-muted text-lg leading-relaxed">
+                        En participant, vous bénéficierez d'une visibilité exceptionnelle auprès des décideurs de l'industrie, d'opportunités de mentorat, et de prix financiers pour accélérer le déploiement de vos solutions.
+                    </p>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div class="bg-neutral-light p-8 rounded-xl border border-neutral-border text-center">
+<div class="font-headline font-extrabold text-accent text-5xl mb-2">+ 50</div>
+<div class="font-label uppercase tracking-widest text-xs font-bold text-primary mb-2">Projets attendus</div>
+<div class="font-mono text-[10px] text-neutral-muted uppercase">(Prévisionnel)</div>
+</div>
+<div class="bg-neutral-light p-8 rounded-xl border border-neutral-border text-center">
+<div class="font-headline font-extrabold text-accent text-5xl mb-2">4</div>
+<div class="font-label uppercase tracking-widest text-xs font-bold text-primary mb-2">Catégories</div>
+<div class="font-mono text-[10px] text-neutral-muted uppercase">(Prévisionnel)</div>
+</div>
+<div class="bg-neutral-light p-8 rounded-xl border border-neutral-border text-center col-span-2">
+<div class="font-headline font-extrabold text-accent text-5xl mb-2">3</div>
+<div class="font-label uppercase tracking-widest text-xs font-bold text-primary mb-2">Lauréats primés</div>
+<div class="font-mono text-[10px] text-neutral-muted uppercase">(Prévisionnel)</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CATEGORIES Section -->
+<section class="py-24 bg-neutral-light border-y border-neutral-border">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<div class="font-mono text-primary tracking-[0.14em] uppercase text-sm mb-4">
+                    // CATÉGORIES
+                </div>
+<h2 class="font-headline font-extrabold text-primary text-4xl tracking-tighter">
+                    Axes Thématiques
+                </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Card 1 -->
+<div class="bg-white p-8 rounded-xl border border-neutral-border hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+<div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-6 text-accent group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">precision_manufacturing</span>
+</div>
+<h3 class="font-headline font-bold text-primary text-xl mb-3">Innovation industrielle &amp; procédés</h3>
+<p class="font-body text-neutral-muted text-sm">Amélioration de la productivité, nouveaux matériaux, optimisation des chaînes de valeur.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-white p-8 rounded-xl border border-neutral-border hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+<div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-6 text-accent group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<h3 class="font-headline font-bold text-primary text-xl mb-3">Transition énergétique &amp; durabilité</h3>
+<p class="font-body text-neutral-muted text-sm">Énergies renouvelables, gestion de l'eau, économie circulaire en milieu industriel.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-8 rounded-xl border border-neutral-border hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+<div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-6 text-accent group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">memory</span>
+</div>
+<h3 class="font-headline font-bold text-primary text-xl mb-3">Numérique, IA &amp; automatisation</h3>
+<p class="font-body text-neutral-muted text-sm">Industrie 4.0, IoT, maintenance prédictive, jumeaux numériques.</p>
+</div>
+<!-- Card 4 -->
+<div class="bg-white p-8 rounded-xl border border-neutral-border hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
+<div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-6 text-accent group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+</div>
+<h3 class="font-headline font-bold text-primary text-xl mb-3">Entrepreneuriat &amp; startups industrielles</h3>
+<p class="font-body text-neutral-muted text-sm">Nouveaux modèles économiques, services B2B pour l'industrie, incubation.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CALENDAR Section -->
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex items-center justify-between mb-16 border-b border-neutral-border pb-6">
+<div>
+<div class="font-mono text-primary tracking-[0.14em] uppercase text-sm mb-4">
+                        // ÉTAPES CLÉS
+                    </div>
+<h2 class="font-headline font-extrabold text-primary text-4xl tracking-tighter">
+                        Calendrier
+                    </h2>
+</div>
+<span class="bg-neutral-light border border-neutral-border text-neutral-muted font-mono text-xs px-3 py-1 rounded uppercase tracking-wider">
+                    Prévisionnel
+                </span>
+</div>
+<div class="relative border-l-2 border-accent/30 pl-8 space-y-12 ml-4">
+<div class="relative">
+<div class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-white border-4 border-accent"></div>
+<div class="font-mono text-accent font-bold text-lg mb-1">01</div>
+<h3 class="font-headline font-bold text-primary text-xl">Ouverture des candidatures</h3>
+<p class="font-mono text-sm text-neutral-muted mt-2">Date à confirmer</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-white border-4 border-accent"></div>
+<div class="font-mono text-accent font-bold text-lg mb-1">02</div>
+<h3 class="font-headline font-bold text-primary text-xl">Clôture des soumissions</h3>
+<p class="font-mono text-sm text-neutral-muted mt-2">Date à confirmer</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-white border-4 border-accent"></div>
+<div class="font-mono text-accent font-bold text-lg mb-1">03</div>
+<h3 class="font-headline font-bold text-primary text-xl">Annonce des présélectionnés</h3>
+<p class="font-mono text-sm text-neutral-muted mt-2">Février 2026</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-primary border-4 border-accent"></div>
+<div class="font-mono text-accent font-bold text-lg mb-1">04</div>
+<h3 class="font-headline font-bold text-primary text-xl">Grande Finale (Pitch)</h3>
+<p class="font-mono text-sm text-neutral-muted mt-2">27 Février 2026</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-accent border-4 border-accent"></div>
+<div class="font-mono text-accent font-bold text-lg mb-1">05</div>
+<h3 class="font-headline font-bold text-primary text-xl">Remise des Prix</h3>
+<p class="font-mono text-sm text-neutral-muted mt-2">28 Février 2026</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CRITERIA & AWARDS Bento Grid -->
+<section class="py-24 bg-neutral-light border-t border-neutral-border">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Criteria Card -->
+<div class="bg-white p-8 rounded-xl border border-neutral-border lg:col-span-1 flex flex-col">
+<div class="font-mono text-primary tracking-[0.14em] uppercase text-sm mb-4">
+                        // ÉVALUATION
+                    </div>
+<h3 class="font-headline font-extrabold text-primary text-2xl mb-8">Critères de sélection</h3>
+<ul class="space-y-6 flex-grow">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-0.5">check_circle</span>
+<div>
+<span class="font-bold text-neutral block">Pertinence</span>
+<span class="text-sm text-neutral-muted">Réponse à un besoin industriel réel.</span>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-0.5">check_circle</span>
+<div>
+<span class="font-bold text-neutral block">Innovation</span>
+<span class="text-sm text-neutral-muted">Caractère novateur de la solution proposée.</span>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-0.5">check_circle</span>
+<div>
+<span class="font-bold text-neutral block">Faisabilité</span>
+<span class="text-sm text-neutral-muted">Capacité technique et opérationnelle.</span>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-0.5">check_circle</span>
+<div>
+<span class="font-bold text-neutral block">Viabilité</span>
+<span class="text-sm text-neutral-muted">Modèle économique et potentiel de croissance.</span>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-0.5">check_circle</span>
+<div>
+<span class="font-bold text-neutral block">Qualité de présentation</span>
+<span class="text-sm text-neutral-muted">Clarté du dossier et force de conviction du pitch.</span>
+</div>
+</li>
+</ul>
+</div>
+<!-- Awards Section -->
+<div class="lg:col-span-2">
+<div class="bg-primary-dark rounded-xl p-8 h-full relative overflow-hidden text-white flex flex-col">
+<div class="absolute inset-0 blueprint-bg opacity-20"></div>
+<div class="relative z-10 flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-12">
+<div>
+<div class="font-mono text-accent tracking-[0.14em] uppercase text-sm mb-4">
+                                        // RÉCOMPENSES
+                                    </div>
+<h3 class="font-headline font-extrabold text-white text-3xl">Dotations &amp; Prix</h3>
+</div>
+<span class="bg-accent/20 text-accent border border-accent/50 font-mono text-xs px-3 py-1 rounded uppercase tracking-wider">
+                                    En cours de finalisation
+                                </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-auto">
+<!-- 2nd Prize -->
+<div class="bg-white/10 border border-white/20 p-6 rounded-lg backdrop-blur-sm text-center transform md:translate-y-4">
+<div class="font-headline font-bold text-xl mb-1 text-white/90">2ème Prix</div>
+<div class="w-12 h-1 bg-white/30 mx-auto mb-4"></div>
+<p class="text-sm text-white/70">Accompagnement technique &amp; mise en réseau.</p>
+</div>
+<!-- 1st Prize -->
+<div class="bg-accent border border-accent-foreground/20 p-6 rounded-lg shadow-xl text-center transform -translate-y-4">
+<div class="font-headline font-extrabold text-2xl mb-1 text-accent-foreground">Grand Prix</div>
+<div class="w-12 h-1 bg-accent-foreground/30 mx-auto mb-4"></div>
+<p class="font-bold text-accent-foreground mb-2">Dotation Financière</p>
+<p class="text-sm text-accent-foreground/80">(Montant à confirmer) + Mentorat VIP</p>
+</div>
+<!-- 3rd Prize -->
+<div class="bg-white/10 border border-white/20 p-6 rounded-lg backdrop-blur-sm text-center transform md:translate-y-8">
+<div class="font-headline font-bold text-xl mb-1 text-white/90">3ème Prix</div>
+<div class="w-12 h-1 bg-white/30 mx-auto mb-4"></div>
+<p class="text-sm text-white/70">Visibilité &amp; accès aux masterclasses.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- JURY Section -->
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<div class="font-mono text-primary tracking-[0.14em] uppercase text-sm mb-4">
+                    // LE JURY
+                </div>
+<h2 class="font-headline font-extrabold text-primary text-4xl tracking-tighter mb-4">
+                    Comité d'évaluation
+                </h2>
+<p class="font-body text-neutral-muted max-w-2xl mx-auto">
+                    Un panel d'experts issus du monde académique, institutionnel et industriel pour évaluer rigoureusement les projets.
+                </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Jury 1 -->
+<div class="group relative overflow-hidden rounded-xl bg-primary-dark aspect-[3/4]">
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-luminosity opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="A professional duotone blue portrait of a male industry expert, sharp lighting, corporate institutional style, facing camera, high contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1YtTM9LurfkoclAaqXQaWsHLqOjuKBPoZ44e5i7C364Q2olznw5avqLvmsOWqijvZ497sHTDoNTJyVCxCcZBUgooICfNEGN1m2MNGN0wM3wJo2NBionxISc0eJXaqlIHuFng0S6k4j-OkD5AfaEd96MyArjQiZN_KjW1R6o3IscLJ0ONpwUyhY1fWbamX9-7OtNAzHOyQo6nFea6iODl20Jf3rXWJ5NOI7XQAVOYY-0CjLv4rvNSYp4rbfOtIRaEiGtlDPI81Cyk6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/50 to-transparent"></div>
+<div class="absolute top-4 right-4">
+<span class="bg-accent text-accent-foreground font-label text-[10px] uppercase font-bold px-2 py-1 rounded">À confirmer</span>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-6">
+<h3 class="font-headline font-bold text-white text-lg">Konan Yao</h3>
+<p class="font-mono text-accent text-xs mt-1">Directeur Innovation</p>
+</div>
+</div>
+<!-- Jury 2 -->
+<div class="group relative overflow-hidden rounded-xl bg-primary-dark aspect-[3/4]">
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-luminosity opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="A professional duotone blue portrait of a female academic professor, sharp lighting, corporate institutional style, facing camera, high contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1jpqOZh6kqKvA6OCAa-FypScWPu6p5exfhBxXO9PZGkC6gqWMckna0GGxPrOuDgLr2i1zMCJ6njsCECoC9PH4fSwsq_Qv4GhTstTs-VuNOIxt7-V0ncIsCoqh_fue20KKp1UADtXVL1s5CLw38rc7UdjPdeI8a6idVjDTqk7-jO0zILN-RgO8Gd3xwarpntmeq5hVvcZPAGgvHFbP8o6KQGVD0w9YQ3ksL6keUHOYSIKiEc0OWIH9NNzd9dHKbWYN5WXt1tESZNKS"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/50 to-transparent"></div>
+<div class="absolute top-4 right-4">
+<span class="bg-accent text-accent-foreground font-label text-[10px] uppercase font-bold px-2 py-1 rounded">À confirmer</span>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-6">
+<h3 class="font-headline font-bold text-white text-lg">Pr. Aïcha Koffi</h3>
+<p class="font-mono text-accent text-xs mt-1">Chercheuse INP-HB</p>
+</div>
+</div>
+<!-- Jury 3 -->
+<div class="group relative overflow-hidden rounded-xl bg-primary-dark aspect-[3/4]">
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-luminosity opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="A professional duotone blue portrait of a male entrepreneur, sharp lighting, corporate institutional style, facing camera, high contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4r0ZP7Hiwr8DTaPNfEOmEoDWOxHam-bkiO5GBHLrEMYYcDU774ky_5HMq6cU8qDdp6z1BO58S7nA4rGc1o4CpU2KEqNw32zsosBA6uS5og2vAfDE8wCmr3gc9tWRXPS7Orq-mB73IuLFWWqv5iVi0_tEqz_WzHUscmCiSjLeUcAtYyYvu8OcSb6DI5V9DmyGmeleQdnaEhZcQPlHfX4uHlT5myieTDQECRy_0KJAUD_4LHtARynt6OO5r1XPG6cf3UhGz7GtSFRKN"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/50 to-transparent"></div>
+<div class="absolute top-4 right-4">
+<span class="bg-accent text-accent-foreground font-label text-[10px] uppercase font-bold px-2 py-1 rounded">À confirmer</span>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-6">
+<h3 class="font-headline font-bold text-white text-lg">Dr. Ismaël Traoré</h3>
+<p class="font-mono text-accent text-xs mt-1">Expert Industrie 4.0</p>
+</div>
+</div>
+<!-- Jury 4 -->
+<div class="group relative overflow-hidden rounded-xl bg-primary-dark aspect-[3/4] border border-primary">
+<div class="absolute inset-0 bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-white/50 text-4xl">account_balance</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-dark via-primary-dark/50 to-transparent"></div>
+<div class="absolute top-4 right-4">
+<span class="bg-accent text-accent-foreground font-label text-[10px] uppercase font-bold px-2 py-1 rounded">À confirmer</span>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-6">
+<h3 class="font-headline font-bold text-white text-lg">Représentant</h3>
+<p class="font-mono text-accent text-xs mt-1">Ministère du Commerce et de l'Industrie</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- HOW TO PARTICIPATE -->
+<section class="py-24 bg-neutral-light border-t border-neutral-border">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<div class="font-mono text-primary tracking-[0.14em] uppercase text-sm mb-4">
+                    // PROCESSUS
+                </div>
+<h2 class="font-headline font-extrabold text-primary text-4xl tracking-tighter">
+                    Comment participer ?
+                </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-16">
+<div class="text-center">
+<div class="w-16 h-16 bg-white border border-primary text-primary font-mono text-2xl font-bold rounded-full flex items-center justify-center mx-auto mb-4">01</div>
+<h4 class="font-headline font-bold text-primary mb-2">Équipe</h4>
+<p class="text-sm text-neutral-muted">Constituez une équipe pluridisciplinaire (1 à 4 membres).</p>
+</div>
+<div class="text-center relative">
+<div class="hidden md:block absolute top-8 left-0 w-full h-[1px] bg-primary/20 -z-10"></div>
+<div class="w-16 h-16 bg-white border border-primary text-primary font-mono text-2xl font-bold rounded-full flex items-center justify-center mx-auto mb-4">02</div>
+<h4 class="font-headline font-bold text-primary mb-2">Dossier</h4>
+<p class="text-sm text-neutral-muted">Préparez votre business plan et présentation technique.</p>
+</div>
+<div class="text-center relative">
+<div class="hidden md:block absolute top-8 left-0 w-full h-[1px] bg-primary/20 -z-10"></div>
+<div class="w-16 h-16 bg-white border border-primary text-primary font-mono text-2xl font-bold rounded-full flex items-center justify-center mx-auto mb-4">03</div>
+<h4 class="font-headline font-bold text-primary mb-2">Candidature en ligne</h4>
+<p class="text-sm text-neutral-muted">Soumettez votre dossier complet sur la plateforme.</p>
+</div>
+<div class="text-center relative">
+<div class="hidden md:block absolute top-8 left-0 w-full h-[1px] bg-primary/20 -z-10"></div>
+<div class="w-16 h-16 bg-primary text-white font-mono text-2xl font-bold rounded-full flex items-center justify-center mx-auto mb-4">04</div>
+<h4 class="font-headline font-bold text-primary mb-2">Présentation</h4>
+<p class="text-sm text-neutral-muted">Si présélectionné, pitchez devant le grand jury.</p>
+</div>
+</div>
+<div class="text-center">
+<button class="bg-primary text-white font-label uppercase tracking-widest text-sm font-bold px-8 py-4 rounded hover:bg-primary-dark transition-colors duration-300">
+                    Déposer ma candidature
+                </button>
+</div>
+</div>
+</section>
+<!-- FINAL CTA -->
+<section class="py-32 bg-primary-dark relative overflow-hidden text-center">
+<div class="absolute inset-0 blueprint-bg opacity-30"></div>
+<div class="max-w-3xl mx-auto px-8 relative z-10">
+<h2 class="font-headline font-extrabold text-white text-5xl tracking-tighter mb-8">
+                Prêt à relever le défi ?
+            </h2>
+<p class="font-body text-white/80 text-xl mb-10">
+                L'avenir de l'industrie ivoirienne commence avec vos idées.
+            </p>
+<button class="bg-accent text-accent-foreground font-label uppercase tracking-widest text-lg font-bold px-10 py-5 rounded hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+                Déposer ma candidature
+            </button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#063A6B] dark:bg-[#082A4D] w-full mt-24 border-t border-white/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 w-full px-8 py-16 max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-lg font-headline font-extrabold text-white mb-6">
+                    La Semaine de l'Industrie
+                </div>
+<p class="font-body text-sm text-white/70 mb-4">
+                    L'ingénierie de précision rencontre le prestige institutionnel.
+                </p>
+<div class="font-body text-sm text-white/50">
+                    © 2026 ESI · INP-HB · Ministère du Commerce et de l'Industrie. Tous droits réservés.
+                </div>
+</div>
+<div class="col-span-1">
+<h4 class="font-headline font-bold text-white mb-6">Liens Rapides</h4>
+<ul class="space-y-3 font-body text-sm">
+<li><a class="text-white/70 hover:text-[#F0A504] transition-colors" href="mentions-legales.html">Mentions Légales</a></li>
+<li><a class="text-white/70 hover:text-[#F0A504] transition-colors" href="mentions-legales.html">Politique de Confidentialité</a></li>
+<li><a class="text-white/70 hover:text-[#F0A504] transition-colors" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div class="col-span-1 md:col-span-2">
+<h4 class="font-headline font-bold text-white mb-6">Newsletter</h4>
+<p class="font-body text-sm text-white/70 mb-4">Restez informé des dernières actualités et annonces importantes.</p>
+<form class="flex gap-2">
+<input class="bg-white/10 border border-white/20 text-white placeholder:text-white/50 px-4 py-2 rounded focus:ring-2 focus:ring-[#F0A504] focus:outline-none flex-grow font-body text-sm" placeholder="Votre adresse email" type="email"/>
+<button class="bg-[#F0A504] text-[#2B1D00] font-label text-xs uppercase tracking-widest font-bold px-6 py-2 rounded hover:opacity-80 transition-opacity" type="submit">
+                        S'abonner
+                    </button>
+</form>
+</div>
+</div>
+</footer>
+
+<!-- === PROTOTYPE NAV (injecté) === -->
+<style>
+#pv-fab{position:fixed;right:18px;bottom:18px;z-index:99999;background:#0F172A;color:#fff;
+border:1px solid #05549D;border-radius:9999px;padding:10px 16px;font:600 13px/1 'Inter',system-ui,sans-serif;
+cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35);display:flex;align-items:center;gap:8px}
+#pv-fab .pv-dot{width:7px;height:7px;border-radius:9999px;background:#F0A504;display:inline-block}
+#pv-panel{position:fixed;right:18px;bottom:64px;z-index:99999;width:288px;max-height:72vh;overflow:auto;
+background:#0F172A;color:#e5e7eb;border:1px solid #1e293b;border-radius:12px;padding:14px 14px 18px;
+box-shadow:0 16px 40px rgba(0,0,0,.5);display:none;font-family:'Inter',system-ui,sans-serif}
+#pv-panel.pv-open{display:block}
+#pv-panel .pv-hd{font:700 12px/1.3 'Space Grotesk','Inter',monospace;letter-spacing:.12em;text-transform:uppercase;color:#F0A504;margin:0 0 4px}
+#pv-panel .pv-sub{font-size:11px;color:#94a3b8;margin:0 0 12px}
+#pv-panel .pv-grp{font:700 10px/1 monospace;letter-spacing:.14em;text-transform:uppercase;color:#64748b;margin:14px 0 6px;border-top:1px solid #1e293b;padding-top:12px}
+#pv-panel .pv-grp:first-of-type{border-top:0;padding-top:0}
+#pv-panel .pv-lnk{display:block;padding:7px 10px;border-radius:8px;color:#e5e7eb;text-decoration:none;font-size:13px;transition:background .12s}
+#pv-panel .pv-lnk:hover{background:#1e293b;color:#fff}
+#pv-panel .pv-cur{background:#05549D;color:#fff;font-weight:600}
+@media print{#pv-fab,#pv-panel{display:none!important}}
+</style>
+<button id="pv-fab" onclick="var p=document.getElementById('pv-panel');p.classList.toggle('pv-open')">
+<span class="pv-dot"></span>Toutes les pages</button>
+<div id="pv-panel">
+<p class="pv-hd">Prototype — SI 2026</p>
+<p class="pv-sub">Naviguez entre les 26 écrans. Les liens de la navbar, du footer et les CTA sont câblés.</p>
+<div class="pv-grp">Pages publiques</div>
+<a class="pv-lnk" href="accueil.html">Accueil</a>
+<a class="pv-lnk" href="programme.html">Programme</a>
+<a class="pv-lnk" href="intervenants.html">Intervenants</a>
+<a class="pv-lnk pv-cur" href="projets-concours.html">Projets &amp; Concours</a>
+<a class="pv-lnk" href="sponsoring.html">Sponsoring &amp; Partenariat</a>
+<a class="pv-lnk" href="archives.html">Archives</a>
+<a class="pv-lnk" href="inscription.html">Inscription</a>
+<a class="pv-lnk" href="contact.html">Contact</a>
+<div class="pv-grp">Pages de détail</div>
+<a class="pv-lnk" href="detail-edition-2025.html">Détail édition 2025</a>
+<a class="pv-lnk" href="fiche-intervenant.html">Fiche intervenant</a>
+<a class="pv-lnk" href="article.html">Article d&#x27;actualité</a>
+<a class="pv-lnk" href="fiche-partenaire.html">Fiche partenaire</a>
+<div class="pv-grp">Espace compte</div>
+<a class="pv-lnk" href="confirmation-inscription.html">Confirmation d&#x27;inscription</a>
+<a class="pv-lnk" href="connexion.html">Connexion</a>
+<a class="pv-lnk" href="mot-de-passe-oublie.html">Mot de passe oublié</a>
+<a class="pv-lnk" href="reinitialisation.html">Réinitialisation</a>
+<a class="pv-lnk" href="creation-compte.html">Création de compte</a>
+<a class="pv-lnk" href="mon-espace.html">Mon espace</a>
+<div class="pv-grp">Back-office (admin)</div>
+<a class="pv-lnk" href="connexion-admin.html">Connexion admin</a>
+<a class="pv-lnk" href="admin-tableau-de-bord.html">Tableau de bord</a>
+<a class="pv-lnk" href="admin-inscriptions.html">Gestion des inscriptions</a>
+<a class="pv-lnk" href="admin-contenu.html">Gestion de contenu</a>
+<a class="pv-lnk" href="admin-candidatures.html">Candidatures &amp; jury</a>
+<a class="pv-lnk" href="admin-parametres.html">Paramètres</a>
+<div class="pv-grp">Système</div>
+<a class="pv-lnk" href="mentions-legales.html">Mentions légales</a>
+<a class="pv-lnk" href="p404.html">Page 404</a>
+</div>
+<script>
+(function(){
+ function nrm(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
+ var FLOW={
+  "se connecter":"mon-espace.html","connexion a mon espace":"mon-espace.html",
+  "creer mon compte":"mon-espace.html","valider mon inscription":"confirmation-inscription.html",
+  "finaliser mon inscription":"confirmation-inscription.html",
+  "acceder au back office":"admin-tableau-de-bord.html","se connecter au back office":"admin-tableau-de-bord.html",
+  "envoyer le lien":"connexion.html","envoyer les instructions":"connexion.html",
+  "envoyer le lien de recuperation":"connexion.html",
+  "reinitialiser mon mot de passe":"connexion.html","reinitialiser le mot de passe":"connexion.html",
+  "definir le nouveau mot de passe":"connexion.html"
+ };
+ document.addEventListener('click',function(e){
+  var el=e.target.closest('button, a[href="#"], a:not([href])');
+  if(!el||el.id==='pv-fab'||el.closest('#pv-panel'))return;
+  var c=el.cloneNode(true);
+  c.querySelectorAll('.material-symbols-outlined,.material-icons,svg,i').forEach(function(n){n.remove();});
+  var t=nrm(c.textContent);
+  if(!t)return;
+  for(var k in FLOW){ if(t===k||t.indexOf(k)!==-1){ e.preventDefault(); location.href=FLOW[k]; return; } }
+ },true);
+})();
+</script>
+<!-- === /PROTOTYPE NAV === -->
+
+</body></html>

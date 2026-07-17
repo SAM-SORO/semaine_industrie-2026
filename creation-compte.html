@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="antialiased h-full" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Créer un compte - La Semaine de l'Industrie 2026</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Manrope:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#05549D', // Bleu primaire
+                            dark: '#063A6B',    // Bleu nuit 1
+                            darker: '#082A4D',  // Bleu nuit 2
+                        },
+                        accent: {
+                            DEFAULT: '#F0A504', // Orange accent
+                            content: '#2B1D00', // Texte sur orange
+                        },
+                        secondary: {
+                            DEFAULT: '#6BB848', // Vert secondaire
+                        },
+                        neutral: {
+                            dark: '#0F172A',
+                            gray: '#333333',
+                            light: '#F9F9F9',
+                            lighter: '#EDEDED',
+                        }
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem", // 8px for buttons
+                        "lg": "0.75rem",     // 12px for cards
+                        "xl": "1rem",        // 16px
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        headline: ["Manrope", "sans-serif"],
+                        display: ["Manrope", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                        mono: ["JetBrains Mono", "monospace"]
+                    },
+                    letterSpacing: {
+                        tight: '-0.02em',
+                        widest: '0.14em',
+                    },
+                    lineHeight: {
+                        relaxed: '1.6',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .blueprint-pattern {
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+    </style>
+</head>
+<body class="h-full bg-white font-body text-neutral-gray selection:bg-accent selection:text-accent-content">
+<!-- SPLIT SCREEN LAYOUT -->
+<div class="flex min-h-full">
+<!-- LEFT COLUMN (45%) -->
+<div class="hidden lg:flex lg:w-[45%] bg-primary-darker blueprint-pattern relative flex-col justify-between px-12 py-16 text-white overflow-hidden">
+<!-- Logo -->
+<div class="relative z-10 flex items-center gap-3">
+<img alt="Logo La Semaine de l'Industrie" class="h-10 w-auto brightness-0 invert" src="https://lh3.googleusercontent.com/aida/AP1WRLv6ViMulxSAoqfr5PH97KY5fJIf44zBVkAOcqTO2q35MjMWlUN5XkSG_IqTV95BTt1xj-tprfmBt9u7ZqFKCDwdvOyAh1-QTIW3pPrHNSAi3n2WOKL8REBQb6ZEoXbOZXHxIWO4jz6nyw30pHSSeU9NPBhfzegEn-QGgTSYg565aOCrDh4wYKrbuQDqX8J6LfgI_1vccwUVwU3pgKxOYN3y8hZyq_JvEmLKsUMnD8jxUaVxTJKa5TO1Rrdy"/>
+<div class="flex flex-col">
+<span class="font-headline font-bold text-lg leading-tight uppercase tracking-tight">La Semaine de</span>
+<span class="font-headline font-extrabold text-xl leading-tight uppercase tracking-tight text-accent">l'Industrie</span>
+</div>
+</div>
+<!-- Content -->
+<div class="relative z-10 max-w-md mt-16">
+<h1 class="font-headline font-extrabold text-4xl leading-[1.1] tracking-tight mb-6">
+                    Rejoignez la communauté.
+                </h1>
+<p class="text-white/80 text-lg leading-relaxed mb-10">
+                    L'ingénierie de précision rencontre le prestige institutionnel. Créez votre compte pour accéder à l'intégralité des services de l'événement.
+                </p>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-accent text-2xl mt-0.5" style="font-variation-settings: 'FILL' 1;">lock</span>
+<div>
+<h3 class="font-headline font-bold text-lg">Un espace personnel sécurisé</h3>
+<p class="text-white/70 text-sm mt-1">Gérez vos informations et préférences en toute tranquillité.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-accent text-2xl mt-0.5" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<div>
+<h3 class="font-headline font-bold text-lg">Votre programme et vos favoris</h3>
+<p class="text-white/70 text-sm mt-1">Planifiez votre visite et ne manquez aucune conférence clé.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-accent text-2xl mt-0.5" style="font-variation-settings: 'FILL' 1;">badge</span>
+<div>
+<h3 class="font-headline font-bold text-lg">Vos inscriptions et votre badge</h3>
+<p class="text-white/70 text-sm mt-1">Générez votre pass d'accès et inscrivez-vous aux ateliers VIP.</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Footer / Back Link -->
+<div class="relative z-10 mt-16">
+<a class="inline-flex items-center gap-2 text-white/80 hover:text-white font-medium transition-colors group" href="#">
+<span class="material-symbols-outlined text-lg transition-transform group-hover:-translate-x-1">arrow_back</span>
+                    Retour au site
+                </a>
+</div>
+<!-- Subtle glow effect -->
+<div class="absolute bottom-0 right-0 w-96 h-96 bg-primary opacity-20 blur-[100px] rounded-full pointer-events-none translate-x-1/2 translate-y-1/3"></div>
+</div>
+<!-- RIGHT COLUMN (55%) -->
+<div class="flex-1 flex flex-col justify-center px-6 py-12 sm:px-12 lg:px-20 xl:px-32 bg-white relative">
+<!-- Mobile Logo Header (Hidden on Desktop) -->
+<div class="lg:hidden flex items-center justify-center gap-3 mb-12">
+<img alt="Logo La Semaine de l'Industrie" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida/AP1WRLv6ViMulxSAoqfr5PH97KY5fJIf44zBVkAOcqTO2q35MjMWlUN5XkSG_IqTV95BTt1xj-tprfmBt9u7ZqFKCDwdvOyAh1-QTIW3pPrHNSAi3n2WOKL8REBQb6ZEoXbOZXHxIWO4jz6nyw30pHSSeU9NPBhfzegEn-QGgTSYg565aOCrDh4wYKrbuQDqX8J6LfgI_1vccwUVwU3pgKxOYN3y8hZyq_JvEmLKsUMnD8jxUaVxTJKa5TO1Rrdy"/>
+<div class="flex flex-col text-primary-darker">
+<span class="font-headline font-bold text-sm leading-tight uppercase tracking-tight">La Semaine de</span>
+<span class="font-headline font-extrabold text-base leading-tight uppercase tracking-tight">l'Industrie</span>
+</div>
+</div>
+<!-- Form Container -->
+<div class="w-full max-w-[440px] mx-auto">
+<!-- Header -->
+<div class="mb-10 text-center lg:text-left">
+<div class="font-mono text-primary text-xs font-medium tracking-widest uppercase mb-4 flex items-center gap-2 justify-center lg:justify-start">
+<span class="w-4 h-px bg-primary/50 block"></span>
+                        // ESPACE PARTICIPANT
+                    </div>
+<h2 class="text-primary-darker font-headline font-extrabold text-3xl tracking-tight mb-2">
+                        Créer un compte
+                    </h2>
+<p class="text-neutral-500 text-sm">
+                        Quelques informations pour commencer votre expérience.
+                    </p>
+</div>
+<!-- Form -->
+<form action="#" class="space-y-5" method="POST">
+<!-- Name Row -->
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-medium text-neutral-dark mb-1" for="prenom">Prénom</label>
+<input class="block w-full rounded-DEFAULT border-neutral-300 shadow-sm focus:border-primary focus:ring-primary sm:text-sm py-2.5 px-3 transition-colors bg-neutral-light focus:bg-white text-neutral-dark placeholder:text-neutral-400" id="prenom" name="prenom" placeholder="Jean" required="" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-neutral-dark mb-1" for="nom">Nom</label>
+<input class="block w-full rounded-DEFAULT border-neutral-300 shadow-sm focus:border-primary focus:ring-primary sm:text-sm py-2.5 px-3 transition-colors bg-neutral-light focus:bg-white text-neutral-dark placeholder:text-neutral-400" id="nom" name="nom" placeholder="Dupont" required="" type="text"/>
+</div>
+</div>
+<!-- Email -->
+<div>
+<label class="block text-sm font-medium text-neutral-dark mb-1" for="email">Adresse e-mail</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-neutral-400 text-[20px]">mail</span>
+</div>
+<input class="block w-full pl-10 rounded-DEFAULT border-neutral-300 shadow-sm focus:border-primary focus:ring-primary sm:text-sm py-2.5 transition-colors bg-neutral-light focus:bg-white text-neutral-dark placeholder:text-neutral-400" id="email" name="email" placeholder="jean.dupont@entreprise.com" required="" type="email"/>
+</div>
+</div>
+<!-- Password -->
+<div>
+<label class="block text-sm font-medium text-neutral-dark mb-1" for="password">Mot de passe</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-neutral-400 text-[20px]">lock</span>
+</div>
+<input class="block w-full pl-10 pr-10 rounded-DEFAULT border-neutral-300 shadow-sm focus:border-primary focus:ring-primary sm:text-sm py-2.5 transition-colors bg-neutral-light focus:bg-white text-neutral-dark" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+<button class="absolute inset-y-0 right-0 pr-3 flex items-center text-neutral-400 hover:text-primary transition-colors focus:outline-none" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+<p class="mt-1.5 text-xs text-neutral-500 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">info</span>
+                            8 caractères minimum, dont un chiffre et un caractère spécial.
+                        </p>
+</div>
+<!-- Confirm Password -->
+<div>
+<label class="block text-sm font-medium text-neutral-dark mb-1" for="password_confirm">Confirmer le mot de passe</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-neutral-400 text-[20px]">lock_reset</span>
+</div>
+<input class="block w-full pl-10 pr-10 rounded-DEFAULT border-neutral-300 shadow-sm focus:border-primary focus:ring-primary sm:text-sm py-2.5 transition-colors bg-neutral-light focus:bg-white text-neutral-dark" id="password_confirm" name="password_confirm" placeholder="••••••••" required="" type="password"/>
+<button class="absolute inset-y-0 right-0 pr-3 flex items-center text-neutral-400 hover:text-primary transition-colors focus:outline-none" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Terms -->
+<div class="flex items-start mt-6">
+<div class="flex h-5 items-center">
+<input class="h-4 w-4 rounded border-neutral-300 text-primary focus:ring-primary bg-neutral-light" id="terms" name="terms" required="" type="checkbox"/>
+</div>
+<div class="ml-3 text-sm">
+<label class="text-neutral-500" for="terms">
+                                J'accepte les <a class="font-semibold text-primary hover:text-primary-dark transition-colors" href="#">conditions d'utilisation</a> et la <a class="font-semibold text-primary hover:text-primary-dark transition-colors" href="mentions-legales.html">politique de confidentialité</a>.
+                            </label>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="pt-4">
+<button class="w-full flex justify-center py-3.5 px-4 border border-transparent rounded-DEFAULT shadow-sm text-base font-bold text-accent-content bg-accent hover:bg-yellow-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accent transition-all transform active:scale-[0.98] shadow-[0_4px_14px_0_rgba(240,165,4,0.39)] hover:shadow-[0_6px_20px_rgba(240,165,4,0.23)]" type="submit">
+                            Créer mon compte
+                        </button>
+</div>
+</form>
+<!-- Divider -->
+<div class="mt-8">
+<div class="relative">
+<div aria-hidden="true" class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-neutral-200"></div>
+</div>
+<div class="relative flex justify-center">
+<span class="px-3 bg-white text-sm text-neutral-400 font-medium">ou</span>
+</div>
+</div>
+</div>
+<!-- Login Link -->
+<div class="mt-8 text-center text-sm">
+<span class="text-neutral-500">Vous avez déjà un compte ?</span>
+<a class="font-bold text-primary hover:text-primary-dark transition-colors ml-1" href="mon-espace.html">
+                        Se connecter
+                    </a>
+</div>
+</div>
+<!-- Footer -->
+<div class="absolute bottom-6 left-0 right-0 text-center">
+<p class="text-xs text-neutral-400 font-mono tracking-wide">
+                    © 2026 La Semaine de l'Industrie — ESI INP-HB
+                </p>
+</div>
+</div>
+</div>
+
+<!-- === PROTOTYPE NAV (injecté) === -->
+<style>
+#pv-fab{position:fixed;right:18px;bottom:18px;z-index:99999;background:#0F172A;color:#fff;
+border:1px solid #05549D;border-radius:9999px;padding:10px 16px;font:600 13px/1 'Inter',system-ui,sans-serif;
+cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35);display:flex;align-items:center;gap:8px}
+#pv-fab .pv-dot{width:7px;height:7px;border-radius:9999px;background:#F0A504;display:inline-block}
+#pv-panel{position:fixed;right:18px;bottom:64px;z-index:99999;width:288px;max-height:72vh;overflow:auto;
+background:#0F172A;color:#e5e7eb;border:1px solid #1e293b;border-radius:12px;padding:14px 14px 18px;
+box-shadow:0 16px 40px rgba(0,0,0,.5);display:none;font-family:'Inter',system-ui,sans-serif}
+#pv-panel.pv-open{display:block}
+#pv-panel .pv-hd{font:700 12px/1.3 'Space Grotesk','Inter',monospace;letter-spacing:.12em;text-transform:uppercase;color:#F0A504;margin:0 0 4px}
+#pv-panel .pv-sub{font-size:11px;color:#94a3b8;margin:0 0 12px}
+#pv-panel .pv-grp{font:700 10px/1 monospace;letter-spacing:.14em;text-transform:uppercase;color:#64748b;margin:14px 0 6px;border-top:1px solid #1e293b;padding-top:12px}
+#pv-panel .pv-grp:first-of-type{border-top:0;padding-top:0}
+#pv-panel .pv-lnk{display:block;padding:7px 10px;border-radius:8px;color:#e5e7eb;text-decoration:none;font-size:13px;transition:background .12s}
+#pv-panel .pv-lnk:hover{background:#1e293b;color:#fff}
+#pv-panel .pv-cur{background:#05549D;color:#fff;font-weight:600}
+@media print{#pv-fab,#pv-panel{display:none!important}}
+</style>
+<button id="pv-fab" onclick="var p=document.getElementById('pv-panel');p.classList.toggle('pv-open')">
+<span class="pv-dot"></span>Toutes les pages</button>
+<div id="pv-panel">
+<p class="pv-hd">Prototype — SI 2026</p>
+<p class="pv-sub">Naviguez entre les 26 écrans. Les liens de la navbar, du footer et les CTA sont câblés.</p>
+<div class="pv-grp">Pages publiques</div>
+<a class="pv-lnk" href="accueil.html">Accueil</a>
+<a class="pv-lnk" href="programme.html">Programme</a>
+<a class="pv-lnk" href="intervenants.html">Intervenants</a>
+<a class="pv-lnk" href="projets-concours.html">Projets &amp; Concours</a>
+<a class="pv-lnk" href="sponsoring.html">Sponsoring &amp; Partenariat</a>
+<a class="pv-lnk" href="archives.html">Archives</a>
+<a class="pv-lnk" href="inscription.html">Inscription</a>
+<a class="pv-lnk" href="contact.html">Contact</a>
+<div class="pv-grp">Pages de détail</div>
+<a class="pv-lnk" href="detail-edition-2025.html">Détail édition 2025</a>
+<a class="pv-lnk" href="fiche-intervenant.html">Fiche intervenant</a>
+<a class="pv-lnk" href="article.html">Article d&#x27;actualité</a>
+<a class="pv-lnk" href="fiche-partenaire.html">Fiche partenaire</a>
+<div class="pv-grp">Espace compte</div>
+<a class="pv-lnk" href="confirmation-inscription.html">Confirmation d&#x27;inscription</a>
+<a class="pv-lnk" href="connexion.html">Connexion</a>
+<a class="pv-lnk" href="mot-de-passe-oublie.html">Mot de passe oublié</a>
+<a class="pv-lnk" href="reinitialisation.html">Réinitialisation</a>
+<a class="pv-lnk pv-cur" href="creation-compte.html">Création de compte</a>
+<a class="pv-lnk" href="mon-espace.html">Mon espace</a>
+<div class="pv-grp">Back-office (admin)</div>
+<a class="pv-lnk" href="connexion-admin.html">Connexion admin</a>
+<a class="pv-lnk" href="admin-tableau-de-bord.html">Tableau de bord</a>
+<a class="pv-lnk" href="admin-inscriptions.html">Gestion des inscriptions</a>
+<a class="pv-lnk" href="admin-contenu.html">Gestion de contenu</a>
+<a class="pv-lnk" href="admin-candidatures.html">Candidatures &amp; jury</a>
+<a class="pv-lnk" href="admin-parametres.html">Paramètres</a>
+<div class="pv-grp">Système</div>
+<a class="pv-lnk" href="mentions-legales.html">Mentions légales</a>
+<a class="pv-lnk" href="p404.html">Page 404</a>
+</div>
+<script>
+(function(){
+ function nrm(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
+ var FLOW={
+  "se connecter":"mon-espace.html","connexion a mon espace":"mon-espace.html",
+  "creer mon compte":"mon-espace.html","valider mon inscription":"confirmation-inscription.html",
+  "finaliser mon inscription":"confirmation-inscription.html",
+  "acceder au back office":"admin-tableau-de-bord.html","se connecter au back office":"admin-tableau-de-bord.html",
+  "envoyer le lien":"connexion.html","envoyer les instructions":"connexion.html",
+  "envoyer le lien de recuperation":"connexion.html",
+  "reinitialiser mon mot de passe":"connexion.html","reinitialiser le mot de passe":"connexion.html",
+  "definir le nouveau mot de passe":"connexion.html"
+ };
+ document.addEventListener('click',function(e){
+  var el=e.target.closest('button, a[href="#"], a:not([href])');
+  if(!el||el.id==='pv-fab'||el.closest('#pv-panel'))return;
+  var c=el.cloneNode(true);
+  c.querySelectorAll('.material-symbols-outlined,.material-icons,svg,i').forEach(function(n){n.remove();});
+  var t=nrm(c.textContent);
+  if(!t)return;
+  for(var k in FLOW){ if(t===k||t.indexOf(k)!==-1){ e.preventDefault(); location.href=FLOW[k]; return; } }
+ },true);
+})();
+</script>
+<!-- === /PROTOTYPE NAV === -->
+
+</body></html>

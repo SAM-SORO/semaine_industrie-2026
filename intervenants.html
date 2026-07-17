@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Intervenants - La Semaine de l'Industrie 2026</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: "#05549D",
+                            dark: "#063A6B",
+                            darker: "#082A4D"
+                        },
+                        accent: {
+                            DEFAULT: "#F0A504",
+                            hover: "#D69303"
+                        },
+                        secondary: {
+                            DEFAULT: "#6BB848"
+                        },
+                        neutral: {
+                            dark: "#0F172A",
+                            darker: "#333333",
+                            light: "#F9F9F9",
+                            lighter: "#EDEDED"
+                        },
+                        text: {
+                            onAccent: "#2B1D00"
+                        }
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "md": "0.5rem", /* 8px */
+                        "lg": "0.75rem", /* 12px */
+                        "xl": "1rem", /* 16px */
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        headline: ["Manrope", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                        label: ["Space Grotesk", "sans-serif"],
+                        mono: ["JetBrains Mono", "monospace"]
+                    },
+                    letterSpacing: {
+                        tighter: '-0.02em',
+                        widest: '0.14em'
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .blueprint-grid {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+            background-position: center center;
+        }
+        
+        .blueprint-grid-dark {
+            background-image: linear-gradient(rgba(5, 84, 157, 0.05) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(5, 84, 157, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+            background-position: center center;
+        }
+
+        .duotone-blue {
+            position: relative;
+        }
+        .duotone-blue::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-color: #05549D;
+            mix-blend-mode: color;
+            opacity: 0.8;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        .group:hover .duotone-blue::after {
+            opacity: 0.4;
+        }
+    </style>
+</head>
+<body class="bg-neutral-light text-neutral-dark font-body antialiased selection:bg-accent selection:text-text-onAccent">
+<!-- Navigation -->
+<nav class="bg-white/90 backdrop-blur-md border-b border-[#EDEDED]/20 shadow-sm sticky top-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<!-- Brand -->
+<a class="text-xl font-headline font-extrabold text-[#05549D] tracking-tighter hover:opacity-80 transition-opacity" href="#">
+                Semaine de l'Industrie
+            </a>
+<!-- Links (Desktop) -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-[#0F172A] font-medium hover:text-[#05549D] transition-colors font-label tracking-widest uppercase text-sm" href="accueil.html">Accueil</a>
+<a class="text-[#0F172A] font-medium hover:text-[#05549D] transition-colors font-label tracking-widest uppercase text-sm" href="programme.html">Programme</a>
+<a class="text-[#F0A504] font-bold border-b-2 border-[#F0A504] pb-1 font-label tracking-widest uppercase text-sm" href="intervenants.html">Intervenants</a>
+<a class="text-[#0F172A] font-medium hover:text-[#05549D] transition-colors font-label tracking-widest uppercase text-sm" href="projets-concours.html">Projets &amp; Concours</a>
+<a class="text-[#0F172A] font-medium hover:text-[#05549D] transition-colors font-label tracking-widest uppercase text-sm" href="sponsoring.html">Sponsoring &amp; Partenariat</a>
+</div>
+<!-- Actions -->
+<div class="flex items-center space-x-4">
+<button class="hidden md:block text-[#0F172A] font-medium hover:text-[#05549D] font-label tracking-widest uppercase text-sm">FR</button>
+<a class="bg-accent text-text-onAccent font-bold rounded-md px-6 py-2.5 hover:bg-[#F0A504] hover:text-[#2B1D00] transition-all duration-300 scale-95 active:scale-90 font-label tracking-widest uppercase text-sm inline-flex items-center" href="inscription.html">
+                    S'inscrire
+                </a>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative bg-primary overflow-hidden pt-24 pb-32">
+<div class="absolute inset-0 blueprint-grid opacity-30"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-primary-darker/80"></div>
+<div class="relative max-w-7xl mx-auto px-8 flex flex-col items-center text-center z-10">
+<span class="font-mono text-accent uppercase tracking-[0.14em] text-sm mb-6 flex items-center gap-2">
+<span class="text-white/50">//</span> ÉDITION 2026
+            </span>
+<h1 class="font-headline font-extrabold text-5xl md:text-7xl text-white tracking-tighter mb-6 max-w-4xl leading-tight">
+                Nos intervenants
+            </h1>
+<p class="font-body text-xl text-white/90 max-w-2xl leading-relaxed">
+                Décideurs, industriels, chercheurs et innovateurs réunis pour penser l'industrie ivoirienne de demain.
+            </p>
+</div>
+</header>
+<!-- Warning Banner -->
+<div class="bg-white border-l-4 border-accent shadow-sm py-4 relative z-20 -mt-8 mx-4 md:mx-auto max-w-5xl rounded-r-md">
+<div class="px-6 flex items-start sm:items-center gap-4">
+<span class="material-symbols-outlined text-accent text-2xl flex-shrink-0 mt-1 sm:mt-0">info</span>
+<p class="font-body text-neutral-darker text-sm sm:text-base font-medium">
+                Liste provisoire — les intervenants sont en cours de confirmation. La programmation définitive sera publiée prochainement.
+            </p>
+</div>
+</div>
+<!-- Main Content Container -->
+<main class="py-24">
+<!-- Grand Témoin Section -->
+<section class="max-w-7xl mx-auto px-8 mb-32">
+<div class="bg-white rounded-xl shadow-sm border border-neutral-lighter overflow-hidden flex flex-col md:flex-row group transition-shadow hover:shadow-md">
+<!-- Image -->
+<div class="md:w-2/5 relative h-96 md:h-auto overflow-hidden">
+<div class="absolute inset-0 duotone-blue z-10"></div>
+<img alt="Pr. Aïcha Koffi" class="object-cover w-full h-full object-center transform transition-transform duration-700 group-hover:scale-105" data-alt="Professional portrait of an African female academic or industry expert, serious yet approachable expression, wearing professional attire. She is in an industrial or modern laboratory setting, softly blurred in the background. High-key lighting, modern aesthetic, high quality corporate photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATNJxKNV8IEdqGtPAb1jjf2q7EurzgRMwCJgVao2Y0LWvz_CkGP3baVqoxUJHnpOb9hlAsdDFv3PZbx2Tp3JfSVlVFyVvqnqV_mS4boRgQl-xNSjwq32qlLZVzya_wuoHyV9GVEmzklqMHCucI9lfhckGR9ZTnW7yE9HMpP-shU-bDTn9o8lx5S8DD5TYpQQXzdCsrLqt_bG7fuQ-t5BYa2mMb8H3qfiOrHriJ1WUy52x5Hu4id41T9NzBeXzpnnlBwFB7fXnCrW1F"/>
+</div>
+<!-- Content -->
+<div class="md:w-3/5 p-10 md:p-16 flex flex-col justify-center bg-white relative">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full pointer-events-none"></div>
+<div class="flex items-center gap-3 mb-4">
+<span class="font-mono text-primary uppercase tracking-[0.14em] text-xs font-semibold">
+                            // GRAND TÉMOIN
+                        </span>
+<span class="bg-accent/10 text-accent font-label text-xs uppercase tracking-wider px-2 py-1 rounded-md font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                            À confirmer
+                        </span>
+</div>
+<h2 class="font-headline font-extrabold text-4xl text-neutral-dark tracking-tight mb-2">Pr. Aïcha Koffi</h2>
+<p class="font-body text-lg text-primary font-medium mb-6">Experte en politique industrielle et transition énergétique</p>
+<div class="h-px w-16 bg-neutral-lighter mb-6"></div>
+<p class="font-body text-neutral-darker leading-relaxed mb-8">
+                        Reconnue pour ses travaux sur l'intégration des énergies renouvelables dans les processus manufacturiers africains, Pr. Koffi conseille plusieurs gouvernements sur leurs stratégies d'industrialisation verte. Elle partagera son analyse sur les leviers d'une croissance industrielle souveraine.
+                    </p>
+<div class="bg-neutral-light p-5 border-l-2 border-primary rounded-r-md">
+<span class="font-mono text-primary text-xs uppercase tracking-widest block mb-2">Thème d'intervention</span>
+<p class="font-headline font-bold text-neutral-dark text-lg">« Vision 2030 : bâtir une industrie ivoirienne compétitive et durable »</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Filters & Grid -->
+<section class="max-w-7xl mx-auto px-8">
+<!-- Filters Header -->
+<div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 mb-12">
+<!-- Pills -->
+<div class="flex flex-wrap gap-2">
+<button class="bg-primary text-white font-label text-xs uppercase tracking-wider px-5 py-2.5 rounded-full font-bold shadow-sm transition-transform active:scale-95">
+                        Tous
+                    </button>
+<button class="bg-white border border-neutral-lighter text-neutral-dark hover:border-primary hover:text-primary font-label text-xs uppercase tracking-wider px-5 py-2.5 rounded-full font-medium transition-all active:scale-95">
+                        Institutionnels
+                    </button>
+<button class="bg-white border border-neutral-lighter text-neutral-dark hover:border-primary hover:text-primary font-label text-xs uppercase tracking-wider px-5 py-2.5 rounded-full font-medium transition-all active:scale-95">
+                        Industriels
+                    </button>
+<button class="bg-white border border-neutral-lighter text-neutral-dark hover:border-primary hover:text-primary font-label text-xs uppercase tracking-wider px-5 py-2.5 rounded-full font-medium transition-all active:scale-95">
+                        Experts &amp; académiques
+                    </button>
+<button class="bg-white border border-neutral-lighter text-neutral-dark hover:border-primary hover:text-primary font-label text-xs uppercase tracking-wider px-5 py-2.5 rounded-full font-medium transition-all active:scale-95">
+                        Innovation &amp; startups
+                    </button>
+</div>
+<!-- Search -->
+<div class="relative w-full lg:w-72">
+<input class="w-full bg-white border border-neutral-lighter rounded-md py-2.5 pl-10 pr-4 text-sm font-body focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-shadow" placeholder="Rechercher un intervenant..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-neutral-400 text-[20px]">search</span>
+</div>
+</div>
+<!-- Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mb-24">
+<!-- Card 1 -->
+<div class="group relative bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-neutral-lighter flex flex-col h-full cursor-pointer">
+<div class="absolute top-3 right-3 z-20">
+<span class="bg-accent text-text-onAccent font-label text-[10px] uppercase tracking-wider px-2 py-1 rounded shadow-sm font-bold flex items-center gap-1 backdrop-blur-md">
+<span class="material-symbols-outlined text-[12px]">schedule</span> À confirmer
+                        </span>
+</div>
+<div class="relative h-64 overflow-hidden bg-neutral-200">
+<div class="absolute inset-0 duotone-blue z-10"></div>
+<img alt="Konan Yao" class="w-full h-full object-cover object-top transform transition-transform duration-700 group-hover:scale-110" data-alt="Professional portrait of an African male industry leader, confident expression, wearing a tailored business suit. Industrial machinery blurred subtly in the background. Corporate photography style, high quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxcOVUuMFit9AbeGpKO-o6tMb2i_huHJmNZijpAvw0RQnnTaVVn_LN0Clzij2j1L9SAR5mF2DG-NLd2xuQ3Yx9sD4Tlf2ovjeFBvcmpIzsMDEtfaM5pHIjq_vlOZRLsLdJOoSXWBCb5i7S14H7BczoO_RWxIBEedWgUiLCEtIUl1W-xOexvqPmYk2ipjQ9sRih_pMRDY8_wKYS9Pi2RYwpbFYW5cM_R4eyCtKfq1dncLeP0_zADQwmTabdUdzFO7__k3Bv1dDld2Yk"/>
+</div>
+<div class="p-5 flex-grow flex flex-col justify-end border-t-2 border-transparent group-hover:border-accent transition-colors">
+<span class="font-mono text-neutral-500 text-[10px] uppercase tracking-widest mb-1 block">Industriels</span>
+<h3 class="font-headline font-bold text-lg text-neutral-dark mb-1 leading-tight">Konan Yao</h3>
+<p class="font-body text-sm text-primary font-medium line-clamp-2">Directeur Général, Industrie Cacaoyère Ivoirienne</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-neutral-lighter flex flex-col h-full cursor-pointer">
+<div class="absolute top-3 right-3 z-20">
+<span class="bg-accent text-text-onAccent font-label text-[10px] uppercase tracking-wider px-2 py-1 rounded shadow-sm font-bold flex items-center gap-1 backdrop-blur-md">
+<span class="material-symbols-outlined text-[12px]">schedule</span> À confirmer
+                        </span>
+</div>
+<div class="relative h-64 overflow-hidden bg-neutral-200">
+<div class="absolute inset-0 duotone-blue z-10"></div>
+<img alt="Fatoumata Bamba" class="w-full h-full object-cover object-top transform transition-transform duration-700 group-hover:scale-110" data-alt="Professional portrait of an African female business executive, elegant and authoritative, wearing a modern blazer. Bright corporate office setting softly blurred in the background. High-key lighting, professional aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_OcGZ6GTz-Y1KYPVYi3db6GKTXgOT6jTPoCzw1Hv2A61afpD_kyLK-q57oT5rtuxOohszB9cvdYEeo6lvd09OlYTQAuguw0_z5wvo-VWRJiv0mAF1R-GCj2oroYPocHDBUWpHxh8c7_4DxygrFLCgk2CdFvqU3dc-bTao5QGHCxxPoYxzMuCSQpuk3wFcciPlJb45oHti7S6RDkzRFOWm_oFAIQFwWMZ_o1BY-7POWsDDyuJyhBwOFevw7YvBx403nIFrvn47O7dk"/>
+</div>
+<div class="p-5 flex-grow flex flex-col justify-end border-t-2 border-transparent group-hover:border-accent transition-colors">
+<span class="font-mono text-neutral-500 text-[10px] uppercase tracking-widest mb-1 block">Industriels</span>
+<h3 class="font-headline font-bold text-lg text-neutral-dark mb-1 leading-tight">Fatoumata Bamba</h3>
+<p class="font-body text-sm text-primary font-medium line-clamp-2">Directrice Supply Chain, SIR</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-neutral-lighter flex flex-col h-full cursor-pointer">
+<div class="absolute top-3 right-3 z-20">
+<span class="bg-accent text-text-onAccent font-label text-[10px] uppercase tracking-wider px-2 py-1 rounded shadow-sm font-bold flex items-center gap-1 backdrop-blur-md">
+<span class="material-symbols-outlined text-[12px]">schedule</span> À confirmer
+                        </span>
+</div>
+<div class="relative h-64 overflow-hidden bg-neutral-200">
+<div class="absolute inset-0 duotone-blue z-10"></div>
+<img alt="Dr. Ismaël Traoré" class="w-full h-full object-cover object-top transform transition-transform duration-700 group-hover:scale-110" data-alt="Professional portrait of an African male academic researcher, wearing glasses and a smart casual jacket. University campus or research lab subtly blurred in the background. Thoughtful expression, high-quality corporate headshot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDljkjNbywoXYdT6_CG6WsDgjnkImQo21OoONxxsSbhkMucSFMq-bgrSxVlE2Y9312XVZ28RpLo8iNZpJfG7hzywmMCYgm2UdvHtFvA4f7P7I_kxKdGpDKeCBxGWHVD0BlXU9z9vtlIPlqbv3Q1tfATZpqHoJzkZSaER8v-WgYGhqSydW5WZbQnJ_FE-Y-P2yrJR9KcO3LyGfk5oMuJbyTkGFiQhua0O2XUSri_2wJ7wmezoKLbTityXo3ESi90ea3ZLOeNRo6fH5jj"/>
+</div>
+<div class="p-5 flex-grow flex flex-col justify-end border-t-2 border-transparent group-hover:border-accent transition-colors">
+<span class="font-mono text-neutral-500 text-[10px] uppercase tracking-widest mb-1 block">Experts &amp; académiques</span>
+<h3 class="font-headline font-bold text-lg text-neutral-dark mb-1 leading-tight">Dr. Ismaël Traoré</h3>
+<p class="font-body text-sm text-primary font-medium line-clamp-2">Chercheur associé, Laboratoire des Matériaux Avancés</p>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group relative bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-neutral-lighter flex flex-col h-full cursor-pointer">
+<div class="absolute top-3 right-3 z-20">
+<span class="bg-accent text-text-onAccent font-label text-[10px] uppercase tracking-wider px-2 py-1 rounded shadow-sm font-bold flex items-center gap-1 backdrop-blur-md">
+<span class="material-symbols-outlined text-[12px]">schedule</span> À confirmer
+                        </span>
+</div>
+<div class="relative h-64 overflow-hidden bg-neutral-200 flex items-center justify-center bg-neutral-100">
+<span class="material-symbols-outlined text-6xl text-primary/20">account_balance</span>
+</div>
+<div class="p-5 flex-grow flex flex-col justify-end border-t-2 border-transparent group-hover:border-accent transition-colors">
+<span class="font-mono text-neutral-500 text-[10px] uppercase tracking-widest mb-1 block">Institutionnels</span>
+<h3 class="font-headline font-bold text-lg text-neutral-dark mb-1 leading-tight">Représentant(e)</h3>
+<p class="font-body text-sm text-primary font-medium line-clamp-2">Ministère du Commerce et de l'Industrie</p>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group relative bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-neutral-lighter flex flex-col h-full cursor-pointer">
+<div class="absolute top-3 right-3 z-20">
+<span class="bg-accent text-text-onAccent font-label text-[10px] uppercase tracking-wider px-2 py-1 rounded shadow-sm font-bold flex items-center gap-1 backdrop-blur-md">
+<span class="material-symbols-outlined text-[12px]">schedule</span> À confirmer
+                        </span>
+</div>
+<div class="relative h-64 overflow-hidden bg-neutral-200">
+<div class="absolute inset-0 duotone-blue z-10"></div>
+<img alt="Awa Diomandé" class="w-full h-full object-cover object-top transform transition-transform duration-700 group-hover:scale-110" data-alt="Professional portrait of a young African female industrial engineer, wearing a safety helmet and high-visibility vest over a smart shirt. Manufacturing plant blurred in the background. Bright lighting, professional photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_UpyxgjCxKGr7OGRgWnrZ6bbte-NVvoO1kAaIvfD-NMbgN--B_TIKh4KYZIknAxf1JCieTapVc_Iscnyv6Jz-Sdlby9CxKs4MJtkx5EOCHeTzDSTrMq4KzSiA4OlbCMxEK4pawVH7rLJl2hIv_a3VFtRkF9iaXnHQrUmVPze3VphKZL4gMt4mrJ2YjqOhuGWxVCwRtxChjoa0UeGE9eOQZX1GaPTm6rFzWXvBEhXVfiCsaGjuNeegHqCOjpaYCgFAxKPQhWXXZMF0"/>
+</div>
+<div class="p-5 flex-grow flex flex-col justify-end border-t-2 border-transparent group-hover:border-accent transition-colors">
+<span class="font-mono text-neutral-500 text-[10px] uppercase tracking-widest mb-1 block">Industriels</span>
+<h3 class="font-headline font-bold text-lg text-neutral-dark mb-1 leading-tight">Awa Diomandé</h3>
+<p class="font-body text-sm text-primary font-medium line-clamp-2">Chef de projet Industrialisation, Siemens Afrique de l'Ouest</p>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group relative bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-neutral-lighter flex flex-col h-full cursor-pointer">
+<div class="absolute top-3 right-3 z-20">
+<span class="bg-accent text-text-onAccent font-label text-[10px] uppercase tracking-wider px-2 py-1 rounded shadow-sm font-bold flex items-center gap-1 backdrop-blur-md">
+<span class="material-symbols-outlined text-[12px]">schedule</span> À confirmer
+                        </span>
+</div>
+<div class="relative h-64 overflow-hidden bg-neutral-200">
+<div class="absolute inset-0 duotone-blue z-10"></div>
+<img alt="Serge Kouassi" class="w-full h-full object-cover object-top transform transition-transform duration-700 group-hover:scale-110" data-alt="Professional portrait of a young African male tech entrepreneur, casual yet sharp attire (t-shirt and blazer). Modern coworking space or tech hub blurred in the background. Dynamic lighting, modern startup aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCwmPHj4AlKavBo6McdkVjWQsSwUW2gkv2HAN3lrsmJ7aCK7kYJDa1gkcXPy2AWhiqAjPUx9EFh_wZFABxofKGy_syrfzHMWVMQKK_ck3uEfMueyvUw-ieihHOxwGzoBUYHv4QTdTttvS-QK5vC9VK1Q4rSRhmh7lSWcn2LES2N5V3ESRVEKGmxwPShIP2P4MnIUxT2bPoeajIIRJ-hLghLl45zHumCf-iCRSLpuunXFGEZ8gDmxOUFJFCgt6lLfccVwdGPJAXhWsw"/>
+</div>
+<div class="p-5 flex-grow flex flex-col justify-end border-t-2 border-transparent group-hover:border-accent transition-colors">
+<span class="font-mono text-neutral-500 text-[10px] uppercase tracking-widest mb-1 block">Innovation &amp; startups</span>
+<h3 class="font-headline font-bold text-lg text-neutral-dark mb-1 leading-tight">Serge Kouassi</h3>
+<p class="font-body text-sm text-primary font-medium line-clamp-2">CEO &amp; Fondateur, AgriTech CI</p>
+</div>
+</div>
+<!-- Card 7 -->
+<div class="group relative bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-neutral-lighter flex flex-col h-full cursor-pointer">
+<div class="absolute top-3 right-3 z-20">
+<span class="bg-accent text-text-onAccent font-label text-[10px] uppercase tracking-wider px-2 py-1 rounded shadow-sm font-bold flex items-center gap-1 backdrop-blur-md">
+<span class="material-symbols-outlined text-[12px]">schedule</span> À confirmer
+                        </span>
+</div>
+<div class="relative h-64 overflow-hidden bg-neutral-200">
+<div class="absolute inset-0 duotone-blue z-10"></div>
+<img alt="Dr. Nadège Aké" class="w-full h-full object-cover object-top transform transition-transform duration-700 group-hover:scale-110" data-alt="Professional portrait of an African female data scientist or expert, wearing a sharp business suit. Abstract data visualizations or modern architectural lines softly blurred in the background. Serious and professional tone." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS45eJwj2PoRrXOv6DFFXFlER7B1jtIuptdCA4YFCNMLHCtWBaikgXu3jlqiOy4sbWryTnfsN-x1KUe_Aig6m8rWJ56GTgSqfGB0064_aH5Pt02cgpcAHbdGAzNIkPYqFsVwEC60QYj6EQxvEs9rUyr6zmlUisbumkAQlKQPUuNnOgO47RKrKhjtDWRqHAOFFdRz05dAR6SbZ_pnwKWFVYz0yA6sp6YX92Du5TYtujLe40FcRgOjpoC2ulIROYo9ewI3IZSer2WPQl"/>
+</div>
+<div class="p-5 flex-grow flex flex-col justify-end border-t-2 border-transparent group-hover:border-accent transition-colors">
+<span class="font-mono text-neutral-500 text-[10px] uppercase tracking-widest mb-1 block">Experts &amp; académiques</span>
+<h3 class="font-headline font-bold text-lg text-neutral-dark mb-1 leading-tight">Dr. Nadège Aké</h3>
+<p class="font-body text-sm text-primary font-medium line-clamp-2">Experte en IA appliquée à la logistique</p>
+</div>
+</div>
+<!-- Card 8 -->
+<div class="group relative bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 border border-neutral-lighter flex flex-col h-full cursor-pointer">
+<div class="absolute top-3 right-3 z-20">
+<span class="bg-accent text-text-onAccent font-label text-[10px] uppercase tracking-wider px-2 py-1 rounded shadow-sm font-bold flex items-center gap-1 backdrop-blur-md">
+<span class="material-symbols-outlined text-[12px]">schedule</span> À confirmer
+                        </span>
+</div>
+<div class="relative h-64 overflow-hidden bg-neutral-200">
+<div class="absolute inset-0 duotone-blue z-10"></div>
+<img alt="Ibrahim Coulibaly" class="w-full h-full object-cover object-top transform transition-transform duration-700 group-hover:scale-110" data-alt="Professional portrait of an African male operations manager, middle-aged, wearing a business shirt and tie. Industrial port or logistics center blurred in the background. Confident and experienced look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJFHPdnvBOnlvDwztgnwPpzqZkvfpO4qTp9dYu3LE2YdTpQdcM6pKRILLW5AlqwdS1IKsGMPT2jNYCA3okNRO7_Uw2w36Pt_OMlsnIYDDA9lzB73V5c0U7Jy38482v-Ih0jEPUlYEp5cy3jPQksmIJtnPGOQk8nTQz3MiORhYeRB-sN5daBk6Vu_vclJJhXD-gUCTE79F7qwChVLtauppOt5wTbmVTw2DAkUgnH5rii2tnbRWZU4OdFkydaYvZpCw2LeZLW4uJ8-gW"/>
+</div>
+<div class="p-5 flex-grow flex flex-col justify-end border-t-2 border-transparent group-hover:border-accent transition-colors">
+<span class="font-mono text-neutral-500 text-[10px] uppercase tracking-widest mb-1 block">Industriels</span>
+<h3 class="font-headline font-bold text-lg text-neutral-dark mb-1 leading-tight">Ibrahim Coulibaly</h3>
+<p class="font-body text-sm text-primary font-medium line-clamp-2">Directeur des Opérations, Port Autonome</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Become Speaker Block -->
+<section class="max-w-4xl mx-auto px-8 mb-24">
+<div class="bg-white border-2 border-dashed border-neutral-300 rounded-xl p-10 text-center hover:border-primary transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block">record_voice_over</span>
+<h3 class="font-headline font-extrabold text-2xl text-neutral-dark mb-3">Vous souhaitez intervenir ?</h3>
+<p class="font-body text-neutral-darker mb-8 max-w-2xl mx-auto">
+                    Participez aux panels de discussion ou proposez une masterclass lors de cette 3e édition. Les candidatures sont ouvertes aux professionnels de l'industrie, chercheurs et porteurs de projets innovants.
+                </p>
+<button class="bg-accent text-text-onAccent font-label tracking-widest uppercase text-sm px-8 py-3 rounded-md font-bold hover:bg-[#F0A504] hover:shadow-lg transition-all active:scale-95">
+                    Proposer une intervention
+                </button>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="relative bg-primary-dark overflow-hidden py-24 mx-4 md:mx-8 rounded-2xl max-w-7xl lg:mx-auto">
+<div class="absolute inset-0 blueprint-grid opacity-20"></div>
+<div class="absolute inset-0 bg-gradient-to-br from-primary-darker/90 via-primary-dark/80 to-primary/40"></div>
+<div class="relative z-10 flex flex-col items-center text-center px-8">
+<h2 class="font-headline font-extrabold text-3xl md:text-5xl text-white mb-6">Rencontrez les acteurs de l'industrie</h2>
+<div class="flex flex-col sm:flex-row gap-4 mb-8">
+<button class="bg-accent text-text-onAccent font-label tracking-widest uppercase text-sm px-8 py-3.5 rounded-md font-bold hover:bg-[#F0A504] hover:shadow-lg transition-all active:scale-95">
+                        S'inscrire à l'événement
+                    </button>
+<button class="bg-transparent border-2 border-white text-white font-label tracking-widest uppercase text-sm px-8 py-3.5 rounded-md font-bold hover:bg-white hover:text-primary-dark transition-all active:scale-95">
+                        Voir le programme
+                    </button>
+</div>
+<div class="flex items-center gap-2 text-white/80 font-mono text-sm tracking-wider">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+                    25 – 28 février 2026 · INP-HB Centre, Yamoussoukro
+                </div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#063A6B] dark:bg-[#082A4D] w-full mt-24 border-t border-white/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 w-full px-8 py-16 max-w-7xl mx-auto">
+<!-- Brand & Copyright -->
+<div class="flex flex-col space-y-6">
+<a class="text-lg font-headline font-extrabold text-white hover:opacity-80 transition-opacity focus:ring-2 focus:ring-[#F0A504] inline-block w-fit" href="#">
+                    Semaine de l'Industrie
+                </a>
+<p class="font-body text-sm text-white/70 leading-relaxed">
+                    © 2026 ESI · INP-HB · Ministère du Commerce et de l'Industrie. Tous droits réservés.
+                </p>
+</div>
+<!-- Links Column 1 -->
+<div class="flex flex-col space-y-4">
+<h4 class="font-label text-xs uppercase tracking-widest text-[#F0A504]">Légal</h4>
+<a class="font-body text-sm text-white/70 hover:text-[#F0A504] transition-colors focus:ring-2 focus:ring-[#F0A504] inline-block w-fit" href="mentions-legales.html">Mentions Légales</a>
+<a class="font-body text-sm text-white/70 hover:text-[#F0A504] transition-colors focus:ring-2 focus:ring-[#F0A504] inline-block w-fit" href="mentions-legales.html">Politique de Confidentialité</a>
+</div>
+<!-- Links Column 2 -->
+<div class="flex flex-col space-y-4">
+<h4 class="font-label text-xs uppercase tracking-widest text-[#F0A504]">Événement</h4>
+<a class="font-body text-sm text-white/70 hover:text-[#F0A504] transition-colors focus:ring-2 focus:ring-[#F0A504] inline-block w-fit" href="contact.html">Contact</a>
+<a class="font-body text-sm text-white/70 hover:text-[#F0A504] transition-colors focus:ring-2 focus:ring-[#F0A504] inline-block w-fit" href="intervenants.html">Intervenants</a>
+</div>
+<!-- Newsletter -->
+<div class="flex flex-col space-y-4">
+<h4 class="font-label text-xs uppercase tracking-widest text-[#F0A504]">Newsletter</h4>
+<p class="font-body text-sm text-white/70 mb-2">Restez informé des dernières annonces de programmation.</p>
+<div class="flex">
+<input class="bg-white/10 border border-white/20 text-white placeholder-white/50 text-sm font-body px-4 py-2 rounded-l-md w-full focus:outline-none focus:border-[#F0A504] focus:ring-1 focus:ring-[#F0A504]" placeholder="Votre email" type="email"/>
+<button class="bg-[#F0A504] text-[#2B1D00] px-4 py-2 rounded-r-md hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[20px] pt-1">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</footer>
+
+<!-- === PROTOTYPE NAV (injecté) === -->
+<style>
+#pv-fab{position:fixed;right:18px;bottom:18px;z-index:99999;background:#0F172A;color:#fff;
+border:1px solid #05549D;border-radius:9999px;padding:10px 16px;font:600 13px/1 'Inter',system-ui,sans-serif;
+cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35);display:flex;align-items:center;gap:8px}
+#pv-fab .pv-dot{width:7px;height:7px;border-radius:9999px;background:#F0A504;display:inline-block}
+#pv-panel{position:fixed;right:18px;bottom:64px;z-index:99999;width:288px;max-height:72vh;overflow:auto;
+background:#0F172A;color:#e5e7eb;border:1px solid #1e293b;border-radius:12px;padding:14px 14px 18px;
+box-shadow:0 16px 40px rgba(0,0,0,.5);display:none;font-family:'Inter',system-ui,sans-serif}
+#pv-panel.pv-open{display:block}
+#pv-panel .pv-hd{font:700 12px/1.3 'Space Grotesk','Inter',monospace;letter-spacing:.12em;text-transform:uppercase;color:#F0A504;margin:0 0 4px}
+#pv-panel .pv-sub{font-size:11px;color:#94a3b8;margin:0 0 12px}
+#pv-panel .pv-grp{font:700 10px/1 monospace;letter-spacing:.14em;text-transform:uppercase;color:#64748b;margin:14px 0 6px;border-top:1px solid #1e293b;padding-top:12px}
+#pv-panel .pv-grp:first-of-type{border-top:0;padding-top:0}
+#pv-panel .pv-lnk{display:block;padding:7px 10px;border-radius:8px;color:#e5e7eb;text-decoration:none;font-size:13px;transition:background .12s}
+#pv-panel .pv-lnk:hover{background:#1e293b;color:#fff}
+#pv-panel .pv-cur{background:#05549D;color:#fff;font-weight:600}
+@media print{#pv-fab,#pv-panel{display:none!important}}
+</style>
+<button id="pv-fab" onclick="var p=document.getElementById('pv-panel');p.classList.toggle('pv-open')">
+<span class="pv-dot"></span>Toutes les pages</button>
+<div id="pv-panel">
+<p class="pv-hd">Prototype — SI 2026</p>
+<p class="pv-sub">Naviguez entre les 26 écrans. Les liens de la navbar, du footer et les CTA sont câblés.</p>
+<div class="pv-grp">Pages publiques</div>
+<a class="pv-lnk" href="accueil.html">Accueil</a>
+<a class="pv-lnk" href="programme.html">Programme</a>
+<a class="pv-lnk pv-cur" href="intervenants.html">Intervenants</a>
+<a class="pv-lnk" href="projets-concours.html">Projets &amp; Concours</a>
+<a class="pv-lnk" href="sponsoring.html">Sponsoring &amp; Partenariat</a>
+<a class="pv-lnk" href="archives.html">Archives</a>
+<a class="pv-lnk" href="inscription.html">Inscription</a>
+<a class="pv-lnk" href="contact.html">Contact</a>
+<div class="pv-grp">Pages de détail</div>
+<a class="pv-lnk" href="detail-edition-2025.html">Détail édition 2025</a>
+<a class="pv-lnk" href="fiche-intervenant.html">Fiche intervenant</a>
+<a class="pv-lnk" href="article.html">Article d&#x27;actualité</a>
+<a class="pv-lnk" href="fiche-partenaire.html">Fiche partenaire</a>
+<div class="pv-grp">Espace compte</div>
+<a class="pv-lnk" href="confirmation-inscription.html">Confirmation d&#x27;inscription</a>
+<a class="pv-lnk" href="connexion.html">Connexion</a>
+<a class="pv-lnk" href="mot-de-passe-oublie.html">Mot de passe oublié</a>
+<a class="pv-lnk" href="reinitialisation.html">Réinitialisation</a>
+<a class="pv-lnk" href="creation-compte.html">Création de compte</a>
+<a class="pv-lnk" href="mon-espace.html">Mon espace</a>
+<div class="pv-grp">Back-office (admin)</div>
+<a class="pv-lnk" href="connexion-admin.html">Connexion admin</a>
+<a class="pv-lnk" href="admin-tableau-de-bord.html">Tableau de bord</a>
+<a class="pv-lnk" href="admin-inscriptions.html">Gestion des inscriptions</a>
+<a class="pv-lnk" href="admin-contenu.html">Gestion de contenu</a>
+<a class="pv-lnk" href="admin-candidatures.html">Candidatures &amp; jury</a>
+<a class="pv-lnk" href="admin-parametres.html">Paramètres</a>
+<div class="pv-grp">Système</div>
+<a class="pv-lnk" href="mentions-legales.html">Mentions légales</a>
+<a class="pv-lnk" href="p404.html">Page 404</a>
+</div>
+<script>
+(function(){
+ function nrm(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
+ var FLOW={
+  "se connecter":"mon-espace.html","connexion a mon espace":"mon-espace.html",
+  "creer mon compte":"mon-espace.html","valider mon inscription":"confirmation-inscription.html",
+  "finaliser mon inscription":"confirmation-inscription.html",
+  "acceder au back office":"admin-tableau-de-bord.html","se connecter au back office":"admin-tableau-de-bord.html",
+  "envoyer le lien":"connexion.html","envoyer les instructions":"connexion.html",
+  "envoyer le lien de recuperation":"connexion.html",
+  "reinitialiser mon mot de passe":"connexion.html","reinitialiser le mot de passe":"connexion.html",
+  "definir le nouveau mot de passe":"connexion.html"
+ };
+ document.addEventListener('click',function(e){
+  var el=e.target.closest('button, a[href="#"], a:not([href])');
+  if(!el||el.id==='pv-fab'||el.closest('#pv-panel'))return;
+  var c=el.cloneNode(true);
+  c.querySelectorAll('.material-symbols-outlined,.material-icons,svg,i').forEach(function(n){n.remove();});
+  var t=nrm(c.textContent);
+  if(!t)return;
+  for(var k in FLOW){ if(t===k||t.indexOf(k)!==-1){ e.preventDefault(); location.href=FLOW[k]; return; } }
+ },true);
+})();
+</script>
+<!-- === /PROTOTYPE NAV === -->
+
+</body></html>
